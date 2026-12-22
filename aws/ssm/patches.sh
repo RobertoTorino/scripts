@@ -1,0 +1,50 @@
+#!/bin/sh
+alias assume="source assume"
+PROFILE="LVK-PROD-ADMIN-314842100699"
+#PROFILE="PARADISE-NONPROD-715510619576"
+
+assume "$PROFILE"
+
+# lvk nonprod
+# INSTANCE_ID="i-0f66d923b823efbf3"
+# INSTANCE_ID="i-0007666239101b9a3"
+# INSTANCE_ID="i-01762e3545c3ae0b4"
+# INSTANCE_ID="i-03756117bef7c40a8"
+# INSTANCE_ID="i-0421e5408c7249bdd"
+# INSTANCE_ID="i-064af56f36b0cfeb8"
+# INSTANCE_ID="i-070ae0e5a6e792657"
+# INSTANCE_ID="i-0b0b620d04c754aed"
+
+# lvk prod
+# INSTANCE_ID="i-0221515c170972303"
+# INSTANCE_ID="i-05ae397a92c8f865d"
+# INSTANCE_ID="i-0da27a6a1555043a5"
+# INSTANCE_ID="i-05fb3fc3a05cc2cae"
+# INSTANCE_ID="i-063ddcb8c75ad4e73"
+# INSTANCE_ID="i-07bd5690a38ee195a"
+# INSTANCE_ID="i-0a92cb98575dac1c9"
+# INSTANCE_ID="i-0d3fdd504d87112cb"
+
+# paradise-nonprod
+# INSTANCE_ID="i-0a92cb98575dac1c9"
+
+INSTANCE_ID="i-0da27a6a1555043a5"
+
+aws ssm describe-instance-patches \
+--instance-id ${INSTANCE_ID} \
+--filters Key=State,Values=Missing \
+--output json > "$PROFILE"-"${INSTANCE_ID}"-missing-patches.json
+
+
+# INSTANCE_ID="i-0f66d923b823efbf3"
+# INSTANCE_ID="i-0007666239101b9a3"
+# INSTANCE_ID="i-03756117bef7c40a8"
+# INSTANCE_ID="i-0421e5408c7249bdd"
+# INSTANCE_ID="i-064af56f36b0cfeb8"
+# INSTANCE_ID="i-070ae0e5a6e792657"
+# INSTANCE_ID="i-0b0b620d04c754aed"
+# INSTANCE_ID="i-0221515c170972303"
+# INSTANCE_ID="i-05ae397a92c8f865d"
+# INSTANCE_ID="i-063ddcb8c75ad4e73"
+# INSTANCE_ID="i-0a92cb98575dac1c9"
+# INSTANCE_ID="i-0d3fdd504d87112cb"

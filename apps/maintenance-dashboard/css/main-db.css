@@ -1,0 +1,74 @@
+@media (prefers-color-scheme: dark) {
+    html, body {
+        height: 100%;
+        width: auto;
+        margin: 1vw 1.5vw 0 1.5vw;
+        background-color: rgba(70, 70, 70, 1);
+        color: rgba(255, 255, 255, 0.5);
+        overflow: hidden;
+        box-sizing: border-box;
+        background-image: url(../../../_shared_assets/images/red-gradient.png);
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-size: cover;
+        font-family: 'Raleway', sans-serif;
+    }
+
+    /*set column width, relative to horizontal boxes*/
+    .columnTwo {
+        width: 18vw;
+        margin-right: 1vw;
+        float: left;
+    }
+
+    /*horizontal boxes*/
+    .descriptionBoxes {
+        position: relative;
+        margin-bottom: 1vw;
+        width: 17vw;
+        height: 4vw;
+        cursor: pointer;
+        /*depth effect*/
+        color: rgba(255, 255, 255, 0.5);
+        background: rgb(29, 43, 59);
+        border: 0.01vw solid transparent;
+        border-radius: 0.215vw;
+        box-shadow: 0.157vw 0.157vw 0.525vw rgba(0, 0, 0, 1),
+        0.052vw 0.052vw 0.315vw rgba(255, 255, 255, 0.4),
+        0.157vw 0.157vw 0.525vw rgba(0, 0, 0, 1),
+        0.052vw 0.052vw 0.315vw rgba(255, 255, 255, 0.4);
+        transition: .5s ease-in-out;
+    }
+
+    .descriptionBoxes:hover {
+        color: rgba(255, 255, 255, 0.5);
+        border: 0.01vw solid rgb(178, 54, 55);
+        transform: scale(95%);
+        filter: brightness(75%);
+    }
+
+    .description {
+        display: inline-flex;
+        position: absolute;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        justify-content: center;
+        vertical-align: center;
+        background: transparent;
+        width: 16vw;
+        top: 50%;
+        left: 50%;
+        font-size: 1.3vw;
+        letter-spacing: 0.1vw;
+        font-weight: 600;
+        font-family: 'Raleway', sans-serif;
+        color: rgba(255, 255, 255, 0.5);
+        border-radius: 0.315vw;
+    }
+
+    ::-webkit-scrollbar {
+        width: 0; /* Remove scrollbar space */
+        background: transparent; /* Optional: just make scrollbar invisible */
+    }
+}

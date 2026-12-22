@@ -1,0 +1,442 @@
+{
+ "Description": "Lambda to push logs to ElasticSearch",
+ "Resources": {
+  "prodLogsToElasticSearchLambdaServiceRoleC67FF3DE": {
+   "Type": "AWS::IAM::Role",
+   "Properties": {
+    "AssumeRolePolicyDocument": {
+     "Statement": [
+      {
+       "Action": "sts:AssumeRole",
+       "Effect": "Allow",
+       "Principal": {
+        "Service": "lambda.amazonaws.com"
+       }
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "ManagedPolicyArns": [
+     {
+      "Fn::Join": [
+       "",
+       [
+        "arn:",
+        {
+         "Ref": "AWS::Partition"
+        },
+        ":iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+       ]
+      ]
+     },
+     {
+      "Fn::Join": [
+       "",
+       [
+        "arn:",
+        {
+         "Ref": "AWS::Partition"
+        },
+        ":iam::aws:policy/service-role/AWSLambdaVPCAccessExecutionRole"
+       ]
+      ]
+     }
+    ],
+    "Tags": [
+     {
+      "Key": "Application",
+      "Value": "CSA-CEST-LOGGING-S3"
+     },
+     {
+      "Key": "Area",
+      "Value": "CSA-CONSUMER-SERVICES-AREA"
+     },
+     {
+      "Key": "Automation",
+      "Value": "CDK"
+     },
+     {
+      "Key": "Repository",
+      "Value": "https://bitbucket.org/persgroep/csa-cest-temp-logging-s3/src/main/"
+     },
+     {
+      "Key": "Squad",
+      "Value": "CSA-CEST-CLOUD-ENGINEERING-SUPPORT-TEAM"
+     },
+     {
+      "Key": "StackName",
+      "Value": "PROD-PROD-CSA-CEST-LOGGING-S3"
+     },
+     {
+      "Key": "Stage",
+      "Value": "PROD"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "BUILD-CSALOGGINGPIPELINESTACK/PROD/prod-CSA-CEST-LOGGING-S3/prod-LogsToElasticSearchLambda/ServiceRole/Resource"
+   }
+  },
+  "prodLogsToElasticSearchLambdaServiceRoleDefaultPolicyDF77AEF1": {
+   "Type": "AWS::IAM::Policy",
+   "Properties": {
+    "PolicyDocument": {
+     "Statement": [
+      {
+       "Action": [
+        "ec2:CreateNetworkInterface",
+        "ec2:DeleteNetworkInterface",
+        "ec2:DescribeNetworkInterfaces",
+        "logs:CreateLogGroup",
+        "logs:CreateLogStream",
+        "logs:PutLogEvents"
+       ],
+       "Effect": "Allow",
+       "Resource": "*",
+       "Sid": "AWSLambdaVPCAccessExecutionRole"
+      },
+      {
+       "Action": [
+        "es:ESHttpPost",
+        "es:ESHttpPut"
+       ],
+       "Effect": "Allow",
+       "Resource": "arn:aws:es:eu-west-1:978605098368:domain/csa/*",
+       "Sid": "AWSLambdaOpenSearchPerms"
+      }
+     ],
+     "Version": "2012-10-17"
+    },
+    "PolicyName": "prodLogsToElasticSearchLambdaServiceRoleDefaultPolicyDF77AEF1",
+    "Roles": [
+     {
+      "Ref": "prodLogsToElasticSearchLambdaServiceRoleC67FF3DE"
+     }
+    ]
+   },
+   "Metadata": {
+    "aws:cdk:path": "BUILD-CSALOGGINGPIPELINESTACK/PROD/prod-CSA-CEST-LOGGING-S3/prod-LogsToElasticSearchLambda/ServiceRole/DefaultPolicy/Resource"
+   }
+  },
+  "prodLogsToElasticSearchLambdaSecurityGroup42D71B64": {
+   "Type": "AWS::EC2::SecurityGroup",
+   "Properties": {
+    "GroupDescription": "Automatic security group for Lambda Function BUILDCSALOGGINGPIPELINESTACKPRODprodCSACESTLOGGINGS3prodLogsToElasticSearchLambda77D39CEA",
+    "SecurityGroupEgress": [
+     {
+      "CidrIp": "0.0.0.0/0",
+      "Description": "Allow all outbound traffic by default",
+      "IpProtocol": "-1"
+     }
+    ],
+    "Tags": [
+     {
+      "Key": "Application",
+      "Value": "CSA-CEST-LOGGING-S3"
+     },
+     {
+      "Key": "Area",
+      "Value": "CSA-CONSUMER-SERVICES-AREA"
+     },
+     {
+      "Key": "Automation",
+      "Value": "CDK"
+     },
+     {
+      "Key": "Repository",
+      "Value": "https://bitbucket.org/persgroep/csa-cest-temp-logging-s3/src/main/"
+     },
+     {
+      "Key": "Squad",
+      "Value": "CSA-CEST-CLOUD-ENGINEERING-SUPPORT-TEAM"
+     },
+     {
+      "Key": "StackName",
+      "Value": "PROD-PROD-CSA-CEST-LOGGING-S3"
+     },
+     {
+      "Key": "Stage",
+      "Value": "PROD"
+     }
+    ],
+    "VpcId": "vpc-0dfc6a1954f7b51a5"
+   },
+   "Metadata": {
+    "aws:cdk:path": "BUILD-CSALOGGINGPIPELINESTACK/PROD/prod-CSA-CEST-LOGGING-S3/prod-LogsToElasticSearchLambda/SecurityGroup/Resource"
+   }
+  },
+  "prodLogsToElasticSearchLambda9E6C389E": {
+   "Type": "AWS::Lambda::Function",
+   "Properties": {
+    "Code": {
+     "S3Bucket": "cdk-hnb659fds-assets-224036242458-eu-west-1",
+     "S3Key": "fb9175e39f6c3cb027d9399d4724f0997c9d7c4153fc163d4959d63d5f37f3aa.zip"
+    },
+    "Role": {
+     "Fn::GetAtt": [
+      "prodLogsToElasticSearchLambdaServiceRoleC67FF3DE",
+      "Arn"
+     ]
+    },
+    "Description": "Lambda to push logs to ElasticSearch",
+    "FunctionName": "prod-csa-logs-to-elasticsearch-lambda",
+    "Handler": "index.handler",
+    "MemorySize": 160,
+    "Runtime": "nodejs16.x",
+    "Tags": [
+     {
+      "Key": "Application",
+      "Value": "CSA-CEST-LOGGING-S3"
+     },
+     {
+      "Key": "Area",
+      "Value": "CSA-CONSUMER-SERVICES-AREA"
+     },
+     {
+      "Key": "Automation",
+      "Value": "CDK"
+     },
+     {
+      "Key": "Repository",
+      "Value": "https://bitbucket.org/persgroep/csa-cest-temp-logging-s3/src/main/"
+     },
+     {
+      "Key": "Squad",
+      "Value": "CSA-CEST-CLOUD-ENGINEERING-SUPPORT-TEAM"
+     },
+     {
+      "Key": "StackName",
+      "Value": "PROD-PROD-CSA-CEST-LOGGING-S3"
+     },
+     {
+      "Key": "Stage",
+      "Value": "PROD"
+     }
+    ],
+    "Timeout": 60,
+    "VpcConfig": {
+     "SecurityGroupIds": [
+      {
+       "Fn::GetAtt": [
+        "prodLogsToElasticSearchLambdaSecurityGroup42D71B64",
+        "GroupId"
+       ]
+      }
+     ],
+     "SubnetIds": [
+      "subnet-0d993ef56ac6e3e25",
+      "subnet-0d12d6a9789c7afbf",
+      "subnet-0820db817fe7429ab"
+     ]
+    }
+   },
+   "DependsOn": [
+    "prodLogsToElasticSearchLambdaServiceRoleDefaultPolicyDF77AEF1",
+    "prodLogsToElasticSearchLambdaServiceRoleC67FF3DE"
+   ],
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "BUILD-CSALOGGINGPIPELINESTACK/PROD/prod-CSA-CEST-LOGGING-S3/prod-LogsToElasticSearchLambda/Resource",
+    "aws:asset:path": "../asset.fb9175e39f6c3cb027d9399d4724f0997c9d7c4153fc163d4959d63d5f37f3aa",
+    "aws:asset:is-bundled": false,
+    "aws:asset:property": "Code"
+   }
+  },
+  "prodLogsToElasticSearchLambdaInvokeLambdaViaCw31CEA7D3": {
+   "Type": "AWS::Lambda::Permission",
+   "Properties": {
+    "Action": "lambda:InvokeFunction",
+    "FunctionName": {
+     "Fn::GetAtt": [
+      "prodLogsToElasticSearchLambda9E6C389E",
+      "Arn"
+     ]
+    },
+    "Principal": "logs.amazonaws.com",
+    "SourceAccount": {
+     "Ref": "AWS::AccountId"
+    },
+    "SourceArn": {
+     "Fn::Join": [
+      "",
+      [
+       "arn:aws:logs:",
+       {
+        "Ref": "AWS::Region"
+       },
+       ":",
+       {
+        "Ref": "AWS::AccountId"
+       },
+       ":log-group:*"
+      ]
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "BUILD-CSALOGGINGPIPELINESTACK/PROD/prod-CSA-CEST-LOGGING-S3/prod-LogsToElasticSearchLambda/InvokeLambdaViaCw"
+   }
+  },
+  "prodLogsToElasticSearchLambdaCSACESTLOGGINGS3LOGGROUPCB2984D3": {
+   "Type": "AWS::Logs::LogGroup",
+   "Properties": {
+    "RetentionInDays": 5,
+    "Tags": [
+     {
+      "Key": "Application",
+      "Value": "CSA-CEST-LOGGING-S3"
+     },
+     {
+      "Key": "Area",
+      "Value": "CSA-CONSUMER-SERVICES-AREA"
+     },
+     {
+      "Key": "Automation",
+      "Value": "CDK"
+     },
+     {
+      "Key": "Repository",
+      "Value": "https://bitbucket.org/persgroep/csa-cest-temp-logging-s3/src/main/"
+     },
+     {
+      "Key": "Squad",
+      "Value": "CSA-CEST-CLOUD-ENGINEERING-SUPPORT-TEAM"
+     },
+     {
+      "Key": "StackName",
+      "Value": "PROD-PROD-CSA-CEST-LOGGING-S3"
+     },
+     {
+      "Key": "Stage",
+      "Value": "PROD"
+     }
+    ]
+   },
+   "UpdateReplacePolicy": "Delete",
+   "DeletionPolicy": "Delete",
+   "Metadata": {
+    "aws:cdk:path": "BUILD-CSALOGGINGPIPELINESTACK/PROD/prod-CSA-CEST-LOGGING-S3/prod-LogsToElasticSearchLambda/CSA-CEST-LOGGING-S3-LOGGROUP-}/Resource"
+   }
+  },
+  "prodLogsToElasticSearchLambdaCSACESTLOGGINGS3LOGGROUPsubscriptionfilterCanInvokeLambdaF1EF0E86": {
+   "Type": "AWS::Lambda::Permission",
+   "Properties": {
+    "Action": "lambda:InvokeFunction",
+    "FunctionName": {
+     "Fn::GetAtt": [
+      "prodLogsToElasticSearchLambda9E6C389E",
+      "Arn"
+     ]
+    },
+    "Principal": "logs.amazonaws.com",
+    "SourceArn": {
+     "Fn::GetAtt": [
+      "prodLogsToElasticSearchLambdaCSACESTLOGGINGS3LOGGROUPCB2984D3",
+      "Arn"
+     ]
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "BUILD-CSALOGGINGPIPELINESTACK/PROD/prod-CSA-CEST-LOGGING-S3/prod-LogsToElasticSearchLambda/CSA-CEST-LOGGING-S3-LOGGROUP-}/subscription-filter-/CanInvokeLambda"
+   }
+  },
+  "prodLogsToElasticSearchLambdaCSACESTLOGGINGS3LOGGROUPsubscriptionfilterCB034063": {
+   "Type": "AWS::Logs::SubscriptionFilter",
+   "Properties": {
+    "DestinationArn": {
+     "Fn::GetAtt": [
+      "prodLogsToElasticSearchLambda9E6C389E",
+      "Arn"
+     ]
+    },
+    "FilterPattern": "\"ERROR\"",
+    "LogGroupName": {
+     "Ref": "prodLogsToElasticSearchLambdaCSACESTLOGGINGS3LOGGROUPCB2984D3"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "BUILD-CSALOGGINGPIPELINESTACK/PROD/prod-CSA-CEST-LOGGING-S3/prod-LogsToElasticSearchLambda/CSA-CEST-LOGGING-S3-LOGGROUP-}/subscription-filter-/Resource"
+   }
+  },
+  "LogsToElasticSearchLambdaArn9838BFC3": {
+   "Type": "AWS::SSM::Parameter",
+   "Properties": {
+    "Type": "String",
+    "Value": {
+     "Fn::GetAtt": [
+      "prodLogsToElasticSearchLambda9E6C389E",
+      "Arn"
+     ]
+    },
+    "Description": "ARN of the lambda function that forwards logs to ElasticSearch",
+    "Name": {
+     "Fn::Join": [
+      "",
+      [
+       {
+        "Ref": "prodLogsToElasticSearchLambda9E6C389E"
+       },
+       "-arn"
+      ]
+     ]
+    },
+    "Tags": {
+     "Application": "CSA-CEST-LOGGING-S3",
+     "Area": "CSA-CONSUMER-SERVICES-AREA",
+     "Automation": "CDK",
+     "Repository": "https://bitbucket.org/persgroep/csa-cest-temp-logging-s3/src/main/",
+     "Squad": "CSA-CEST-CLOUD-ENGINEERING-SUPPORT-TEAM",
+     "StackName": "PROD-PROD-CSA-CEST-LOGGING-S3",
+     "Stage": "PROD"
+    }
+   },
+   "Metadata": {
+    "aws:cdk:path": "BUILD-CSALOGGINGPIPELINESTACK/PROD/prod-CSA-CEST-LOGGING-S3/LogsToElasticSearchLambdaArn/Resource"
+   }
+  },
+  "CDKMetadata": {
+   "Type": "AWS::CDK::Metadata",
+   "Properties": {
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/2VQy2rDMBD8ltzlbeNA6bUppJcejPMBQZa3ZmM9glZKCEL/XlkNpqWnmdmdhZltYdfCdiNv3KhxbjQNkI5Bqln0yC56haLsTklLM4wS0iFaFchZ8f5lf/MOvSHmorIgaSD1TuOyqNg5TepefZVlwbuTZMbA8LZA0bCPasawl4wCVVtioIqewv3Du3hZbv8MstBuYkifbloNKz/GgZWny5LuQDqgr/f/piUHm6WwJzt10kuDD+8qchY1YXnKVEy10uMzWVg3Ipz56bp9hRd43pyZqPHRBjII/Q9+A61xhCBiAQAA"
+   },
+   "Metadata": {
+    "aws:cdk:path": "BUILD-CSALOGGINGPIPELINESTACK/PROD/prod-CSA-CEST-LOGGING-S3/CDKMetadata/Default"
+   }
+  }
+ },
+ "Parameters": {
+  "BootstrapVersion": {
+   "Type": "AWS::SSM::Parameter::Value<String>",
+   "Default": "/cdk-bootstrap/hnb659fds/version",
+   "Description": "Version of the CDK Bootstrap resources in this environment, automatically retrieved from SSM Parameter Store. [cdk:skip]"
+  }
+ },
+ "Rules": {
+  "CheckBootstrapVersion": {
+   "Assertions": [
+    {
+     "Assert": {
+      "Fn::Not": [
+       {
+        "Fn::Contains": [
+         [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+         ],
+         {
+          "Ref": "BootstrapVersion"
+         }
+        ]
+       }
+      ]
+     },
+     "AssertDescription": "CDK bootstrap stack version 6 required. Please run 'cdk bootstrap' with a recent version of the CDK CLI."
+    }
+   ]
+  }
+ }
+}

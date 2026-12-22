@@ -1,0 +1,181 @@
+{
+    "totalDiscoveredResources": 555,
+    "resourceCounts": [
+        {
+            "resourceType": "AWS::Config::ResourceCompliance",
+            "count": 232
+        },
+        {
+            "resourceType": "AWS::IAM::Role",
+            "count": 117
+        },
+        {
+            "resourceType": "AWS::Route53Resolver::ResolverRule",
+            "count": 19
+        },
+        {
+            "resourceType": "AWS::CloudFormation::Stack",
+            "count": 18
+        },
+        {
+            "resourceType": "AWS::CodeDeploy::DeploymentConfig",
+            "count": 17
+        },
+        {
+            "resourceType": "AWS::Route53Resolver::ResolverRuleAssociation",
+            "count": 16
+        },
+        {
+            "resourceType": "AWS::Lambda::Function",
+            "count": 15
+        },
+        {
+            "resourceType": "AWS::S3::Bucket",
+            "count": 14
+        },
+        {
+            "resourceType": "AWS::CodeBuild::Project",
+            "count": 11
+        },
+        {
+            "resourceType": "AWS::SecretsManager::Secret",
+            "count": 10
+        },
+        {
+            "resourceType": "AWS::KMS::Key",
+            "count": 9
+        },
+        {
+            "resourceType": "AWS::CloudWatch::Alarm",
+            "count": 8
+        },
+        {
+            "resourceType": "AWS::ECR::Repository",
+            "count": 7
+        },
+        {
+            "resourceType": "AWS::EC2::Subnet",
+            "count": 6
+        },
+        {
+            "resourceType": "AWS::EC2::NetworkInterface",
+            "count": 5
+        },
+        {
+            "resourceType": "AWS::CodePipeline::Pipeline",
+            "count": 5
+        },
+        {
+            "resourceType": "AWS::EC2::RouteTable",
+            "count": 5
+        },
+        {
+            "resourceType": "AWS::SQS::Queue",
+            "count": 4
+        },
+        {
+            "resourceType": "AWS::SNS::Topic",
+            "count": 4
+        },
+        {
+            "resourceType": "AWS::EC2::SecurityGroup",
+            "count": 3
+        },
+        {
+            "resourceType": "AWS::RDS::DBSubnetGroup",
+            "count": 2
+        },
+        {
+            "resourceType": "AWS::IAM::Policy",
+            "count": 2
+        },
+        {
+            "resourceType": "AWS::StepFunctions::StateMachine",
+            "count": 2
+        },
+        {
+            "resourceType": "AWS::EC2::VPCEndpoint",
+            "count": 2
+        },
+        {
+            "resourceType": "AWS::EC2::TransitGateway",
+            "count": 2
+        },
+        {
+            "resourceType": "AWS::ApiGateway::RestApi",
+            "count": 2
+        },
+        {
+            "resourceType": "AWS::EC2::InternetGateway",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::ElasticLoadBalancingV2::Listener",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::EC2::VPC",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::ECS::TaskDefinition",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::Athena::WorkGroup",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::ACM::Certificate",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::RDS::DBInstance",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::EC2::FlowLog",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::EC2::TransitGatewayAttachment",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::ApiGateway::Stage",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::DynamoDB::Table",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::GuardDuty::Detector",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::ECS::Service",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::RDS::DBCluster",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::RDS::DBSecurityGroup",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::EC2::NetworkAcl",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::ECS::Cluster",
+            "count": 1
+        },
+        {
+            "resourceType": "AWS::ElasticLoadBalancingV2::LoadBalancer",
+            "count": 1
+        }
+    ]
+}

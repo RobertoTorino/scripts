@@ -1,0 +1,102 @@
+package main
+
+import (
+	"context"
+	"fmt"
+	"log"
+	"os"
+
+	"github.com/aws/aws-cdk-go/awscdk/v2"
+	"github.com/aws/aws-cdk-go/awscdk/v2/awss3"
+	"github.com/aws/aws-sdk-go-v2/config"
+	"github.com/aws/aws-sdk-go-v2/service/iam"
+	"github.com/aws/aws-sdk-go-v2/service/sts"
+	"github.com/aws/constructs-go/constructs/v10"
+	"github.com/aws/jsii-runtime-go"
+)
+
+var accountInfoPrinted bool
+
+type NewCdkgoAppStackProps struct {
+	awscdk.StackProps
+}
+
+func NewNewCdkgoAppStack(scope constructs.Construct, id string, props *NewCdkgoAppStackProps) awscdk.Stack {
+	var stackProps awscdk.StackProps
+	if props != nil {
+		stackProps = props.StackProps
+	}
+	stack := awscdk.NewStack(scope, &id, &stackProps)
+	addTags(stack)
+
+	awss3.NewBucket(stack, jsii.String("MyNewCdkGoTestBucket"), &awss3.BucketProps{
+		BlockPublicAccess: awss3.BlockPublicAccess_BLOCK_ALL(),
+		EnforceSSL:        jsii.Bool(true),
+		RemovalPolicy:     awscdk.RemovalPolicy_DESTROY,
+		AutoDeleteObjects: jsii.Bool(true),
+	})
+
+	return stack
+}
+
+func main() {
+	defer jsii.Close()
+
+	app := awscdk.NewApp(nil)
+
+	NewNewCdkgoAppStack(app, "NewCdkgoAppStack", &NewCdkgoAppStackProps{
+		awscdk.StackProps{
+			Env: env(),
+		},
+	})
+
+	app.Synth(nil)
+}
+
+func addTags(stack awscdk.Stack) {
+	awscdk.Tags_Of(stack).Add(jsii.String("Application"), jsii.String("cnca-cfd-cdk-demo"), nil)
+	awscdk.Tags_Of(stack).Add(jsii.String("Stage"), jsii.String("dev"), nil)
+}
+
+// Only for dev! env determines the AWS environment (account+region) in which the stack is to be deployed.
+// For more information see: https://docs.aws.amazon.com/cdk/latest/guide/environments.html
+func env() *awscdk.Environment {
+	account := os.Getenv("CDK_DEPLOY_ACCOUNT")
+	region := os.Getenv("CDK_DEPLOY_REGION")
+	if len(account) == 0 || len(region) == 0 {
+		account = os.Getenv("CDK_DEFAULT_ACCOUNT")
+		region = os.Getenv("CDK_DEFAULT_REGION")
+	}
+	if !accountInfoPrinted {
+		printAccountInfo(account)
+		accountInfoPrinted = true
+	}
+	return &awscdk.Environment{
+		Account: jsii.String(account),
+		Region:  jsii.String(region),
+	}
+}
+
+// Only for dev! To output the AWS account id and AWS account alias we make use of the AWS SDK for Go (v2).
+func printAccountInfo(accountID string) {
+	cfg, err := config.LoadDefaultConfig(context.TODO())
+	if err != nil {
+		log.Fatalf("unable to load SDK config, %v", err)
+	}
+	stsClient := sts.NewFromConfig(cfg)
+	iamClient := iam.NewFromConfig(cfg)
+	aliasOutput, err := stsClient.GetCallerIdentity(context.TODO(), &sts.GetCallerIdentityInput{})
+	if err != nil {
+		log.Fatalf("unable to get caller identity, %v", err)
+	}
+	fmt.Printf("AWS Account ID: %s\n", *aliasOutput.Account)
+	aliasesOutput, err := iamClient.ListAccountAliases(context.TODO(), &iam.ListAccountAliasesInput{})
+	if err != nil {
+		log.Fatalf("unable to list account aliases, %v", err)
+	}
+	if len(aliasesOutput.AccountAliases) > 0 {
+		fmt.Printf("AWS Account Alias: %s\n", aliasesOutput.AccountAliases[0])
+	} else {
+		fmt.Println("AWS Account Alias not found")
+	}
+}

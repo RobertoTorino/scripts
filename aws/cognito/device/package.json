@@ -1,0 +1,12 @@
+{
+  "name": "remember_device",
+  "version": "1.0.0",
+  "main": "login.js",
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "aws-amplify": "^6.15.5",
+    "vite": "7.0.5"
+  }
+}

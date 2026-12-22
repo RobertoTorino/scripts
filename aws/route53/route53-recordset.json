@@ -1,0 +1,95 @@
+{
+  "Name": "lvk.dpgmedia.cloud.",
+  "Type": "NS",
+  "TTL": 172800,
+  "ResourceRecords": [
+    {
+      "Value": "ns-711.awsdns-24.net."
+    },
+    {
+      "Value": "ns-31.awsdns-03.com."
+    },
+    {
+      "Value": "ns-1322.awsdns-37.org."
+    },
+    {
+      "Value": "ns-2019.awsdns-60.co.uk."
+    }
+  ]
+}
+{
+  "Name": "lvk.dpgmedia.cloud.",
+  "Type": "SOA",
+  "TTL": 900,
+  "ResourceRecords": [
+    {
+      "Value": "ns-711.awsdns-24.net. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400"
+    }
+  ]
+}
+{
+  "Name": "be-non-prod.lvk.dpgmedia.cloud.",
+  "Type": "CNAME",
+  "TTL": 1800,
+  "ResourceRecords": [
+    {
+      "Value": "nowxni2u7hm7el.cgrfqrbjeyjm.eu-west-1.rds.amazonaws.com"
+    }
+  ]
+}
+{
+  "Name": "lvk-be-a-webforms-non-prod.lvk.dpgmedia.cloud.",
+  "Type": "CNAME",
+  "TTL": 1800,
+  "ResourceRecords": [
+    {
+      "Value": "ip-10-228-192-177.eu-west-1.compute.internal"
+    }
+  ]
+}
+{
+  "Name": "lvk-be-b-webforms-non-prod.lvk.dpgmedia.cloud.",
+  "Type": "CNAME",
+  "TTL": 1800,
+  "ResourceRecords": [
+    {
+      "Value": "ip-10-228-192-143.eu-west-1.compute.internal"
+    }
+  ]
+}
+{
+  "Name": "lvkbetest-admin.webforms.lvk.dpgmedia.cloud.",
+  "Type": "CNAME",
+  "TTL": 1800,
+  "ResourceRecords": [
+    {
+      "Value": "ip-10-228-192-198.eu-west-1.compute.internal"
+    }
+  ]
+}
+{
+  "Name": "lvkbetest.webforms.lvk.dpgmedia.cloud.",
+  "Type": "CNAME",
+  "SetIdentifier": "lvk-be-webforms-non-prod-primary",
+  "Failover": "PRIMARY",
+  "TTL": 1800,
+  "ResourceRecords": [
+    {
+      "Value": "internal-non-p-albpr-19E4KGR16S8CP-1781994817.eu-west-1.elb.amazonaws.com"
+    }
+  ],
+  "HealthCheckId": "6949a31c-1e5a-4f50-9915-25431e02ddd5"
+}
+{
+  "Name": "lvkbetest.webforms.lvk.dpgmedia.cloud.",
+  "Type": "CNAME",
+  "SetIdentifier": "lvk-be-webforms-non-prod-secondary",
+  "Failover": "SECONDARY",
+  "TTL": 1800,
+  "ResourceRecords": [
+    {
+      "Value": "internal-non-p-albse-1W637GNHKF19T-137812334.eu-west-1.elb.amazonaws.com"
+    }
+  ],
+  "HealthCheckId": "f14830cd-9217-462a-8183-14ba282b0829"
+}

@@ -1,0 +1,15 @@
+# Snyk (https://snyk.io) policy file, patches or ignores known vulnerabilities.
+version: v1.828.0
+# ignores vulnerabilities until expiry date; change duration by modifying expiry date
+ignore:
+  SNYK-CC-TF-55:
+    - '*':
+        reason: Non-Encrypted SNS Topic
+        expires: 2022-01-03T21:44:38.180Z
+        created: 2021-12-04T21:44:38.186Z
+  SNYK-CC-AWS-422:
+    - '*':
+        reason: SNS topic is not encrypted with customer managed key
+        expires: 2022-01-03T21:45:31.366Z
+        created: 2021-12-04T21:45:31.373Z
+patch: {}

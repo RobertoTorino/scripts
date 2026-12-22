@@ -1,0 +1,7 @@
+{
+  "parameter_name": "/custom/ubuntu/ami-id",
+  "tag_key": "CreatedBy",
+  "tag_value": "EC2 Image Builder",
+  "description": "AWS Image Builder Recipe For Ubuntu",
+  "dry_run": true
+}

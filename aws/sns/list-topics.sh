@@ -1,0 +1,4 @@
+
+
+aws sns list-topics | jq -r '.Topics[]| .TopicArn' > topics.json
+

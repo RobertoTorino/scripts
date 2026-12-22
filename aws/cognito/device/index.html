@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en/US">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>remember device test</title>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400;500;600;700;800;900&display=swap"
+          rel="stylesheet">
+    <link href="main.css" rel="stylesheet">
+</head>
+<body>
+
+<h3>AWS Cognito MFA + Remember Device - Login Test</h3>
+<h3>Using AWS Amplify v6 Authentication System For Secure Login</h3>
+
+<div class="formsContainer">
+    <form id="login-form">
+        <label class="labelResource">
+            Username:
+            <input class="formInputUser" type="text" id="username" required autocomplete="username"/>
+        </label>
+
+        <label class="labelResource">
+            Password:
+            <input class="formInputPassword" type="password" id="password" required autocomplete="current-password">
+        </label>
+
+        <br>
+
+        <button class="customButton" type="submit" id="signin-button">Sign In</button>
+
+    </form>
+
+    <button class="customButton" id="logout-btn">Logout</button>
+    <button class="customButton" id="forget-device-btn">Forget This Device</button>
+    <button class="customButton" id="check-status-btn">Check Status</button>
+    <button class="customButton" id="clear-all-btn">Clear All</button>
+
+    <div class="login-divider"> <span>OR</span> </div>
+    <button class="customButton onelogin-button" id="onelogin-signin-button">Sign In with OneLogin</button>
+</div>
+
+<script src="./login.js" type="module"></script>
+
+</body>
+</html>

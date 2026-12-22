@@ -1,0 +1,12 @@
+[
+    {
+        "ID": "vpc-000b5c1158fb4c251",
+        "Name": "vpc-non-prod-1-cf",
+        "CIDR": "10.228.192.0/22"
+    },
+    {
+        "ID": "vpc-05dcfe2c91d8be2e8",
+        "Name": "vpc-prod-1-cf",
+        "CIDR": "10.229.192.0/22"
+    }
+]

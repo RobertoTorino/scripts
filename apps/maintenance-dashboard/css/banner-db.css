@@ -1,0 +1,71 @@
+/*Recycle icon*/
+.spin-animation {
+    animation-name: spin;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in-out;
+    transition: 0.5s ease-in-out transform, 0.5s ease-in-out;
+}
+
+.spin-animation:hover {
+    color: rgba(26, 195, 26, .75);
+    filter: brightness(130%);
+    transition: 0.5s ease-in-out transform, 0.5s ease-in-out;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.spinning {
+    animation-name: spin;
+    animation-iteration-count: infinite; /* Run the animation indefinitely */
+}
+
+/*Clear local storage icon*/
+.localStorageAnimation {
+    animation-name: spinning;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in-out;
+    transition: 0.5s ease-in-out transform, 0.5s ease-in-out;
+}
+
+.localStorageAnimation:hover {
+    color: rgba(26, 195, 26, .75);
+    filter: brightness(130%);
+    transition: 0.5s ease-in-out transform, 0.5s ease-in-out;
+}
+
+@keyframes localSpinning {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.localSpinning {
+    animation-name: localSpinning;
+    animation-iteration-count: infinite; /* Run the animation indefinitely */
+}
+
+.material-symbols-sharp {
+    font-variation-settings: 'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+    cursor: pointer;
+    color: rgb(192, 192, 192);
+    transition: .5s ease-in-out;
+    margin-right: 2vw;
+    font-size: 2vw;
+}
+
+.material-symbols-sharp:hover {
+    color: rgba(26, 195, 26, .75);
+}

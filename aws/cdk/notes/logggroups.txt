@@ -1,0 +1,11 @@
+const cloudwatchlogs = new AWS.CloudWatchLogs({region: 'eu-west-1'});
+let nextToken = null;
+do {
+    const logGroupsResponse = await cloudwatchlogs.describeLogGroups({limit: 50, nextToken: nextToken}).promise();
+
+    // Do something with the retrieved log groups
+    console.log(logGroupsResponse.logGroups.map(group => group.arn));
+
+    // Get the next token. If there are no more log groups, the token will be undefined
+    nextToken = logGroupsResponse.nextToken;
+} while (nextToken);

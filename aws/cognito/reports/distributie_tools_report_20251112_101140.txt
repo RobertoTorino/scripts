@@ -1,0 +1,104 @@
+===================================================
+Cognito Login Report
+===================================================
+App Client: DistributionToolsLogin
+Client ID: ioj710lketfjg0mk5hmanaf6l
+Period: 2025-11-05T10:11:40 to 2025-11-12T10:11:40
+Generated: Wed Nov 12 10:11:40 CET 2025
+===================================================
+Collecting login events...
+Processing InitiateAuth events...
+Processing RespondToAuthChallenge events...
+
+Login Events (sample):
+Time                     Event                    IP Address       User ID                           Auth Flow        Status
+----------------------------------------------------------------------------------------------------------------------------
+2025-11-05T10:31:33Z  InitiateAuth  54.216.117.14  a1225bba-5bec-412b-b34c-b924e10e56b2  REFRESH_TOKEN_AUTH  SUCCESS
+2025-11-05T10:34:48Z  InitiateAuth  3.251.175.151  722c8771-267c-444f-8843-5412f27559c8  REFRESH_TOKEN_AUTH  SUCCESS
+2025-11-05T10:40:36Z  InitiateAuth  3.252.170.7    df10185a-8683-48db-b501-5134b533b738  REFRESH_TOKEN_AUTH  SUCCESS
+2025-11-05T10:42:35Z  InitiateAuth  52.48.244.26   7cf7cc76-f7ed-4e20-9efa-cebbb4eb1fd3  REFRESH_TOKEN_AUTH  SUCCESS
+2025-11-05T10:46:56Z  InitiateAuth  52.48.244.26   939c01dc-5095-45a1-b9b9-28115808e469  REFRESH_TOKEN_AUTH  SUCCESS
+2025-11-05T10:48:49Z  InitiateAuth  52.48.244.26   ddb82e88-1c7f-46a3-ad10-7d7dcd349c67  REFRESH_TOKEN_AUTH  SUCCESS
+2025-11-05T10:49:22Z  InitiateAuth  52.48.244.26   94222381-4855-4d11-8800-9f2de84afc9a  REFRESH_TOKEN_AUTH  SUCCESS
+2025-11-05T10:50:59Z  InitiateAuth  52.48.244.26   adefb9c5-fa41-432a-8cd0-97bcabfa556c  REFRESH_TOKEN_AUTH  SUCCESS
+2025-11-05T10:54:26Z  InitiateAuth  52.48.244.26   0da66d4a-d4b4-49ac-8088-6db82f3672b0  REFRESH_TOKEN_AUTH  SUCCESS
+2025-11-05T10:54:32Z  InitiateAuth  52.48.244.26   449f3e45-8323-437d-adfd-d26d719048c6  REFRESH_TOKEN_AUTH  SUCCESS
+... (showing first 10 of     2452 total events)
+
+===================================================
+LOGIN STATISTICS
+===================================================
+Total number of logins: 2452
+Successful logins: 2450
+Failed logins: 0
+0
+Success rate: 99%
+
+Login types breakdown:
+2451 InitiateAuth
+   1 RespondToAuthChallenge
+
+Authentication flows used:
+2450 REFRESH_TOKEN_AUTH
+   2 
+
+Unique users: 289
+Unique IP addresses: 648
+
+Top 10 IP addresses:
+ 109 54.155.112.187
+  96 54.170.152.178
+  49 3.255.136.1
+  45 54.194.62.217
+  42 54.194.171.209
+  34 34.250.17.121
+  31 34.243.234.170
+  30 54.72.102.116
+  29 34.242.227.8
+  28 34.244.125.127
+
+Login activity by hour:
+   2 
+  82 00
+  63 01
+  57 02
+  70 03
+  61 04
+  59 05
+  53 06
+  52 07
+  57 08
+  74 09
+  98 10
+ 114 11
+ 132 12
+ 190 13
+ 186 14
+ 193 15
+ 184 16
+ 156 17
+ 134 18
+ 112 19
+ 108 20
+  82 21
+  72 22
+  61 23
+
+Daily login summary:
+ 243 2025-11-05
+ 572 2025-11-06
+ 375 2025-11-07
+ 198 2025-11-08
+ 158 2025-11-09
+ 417 2025-11-10
+ 373 2025-11-11
+ 114 2025-11-12
+   2 Processing
+
+Peak usage analysis:
+Busiest day:  572 2025-11-06
+Busiest hour:  193 15
+Average logins per day: 350
+
+===================================================
+Report completed: Wed Nov 12 10:13:22 CET 2025

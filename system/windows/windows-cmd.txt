@@ -1,0 +1,5 @@
+winget install --id Microsoft.WindowsTerminal
+
+netstat
+
+

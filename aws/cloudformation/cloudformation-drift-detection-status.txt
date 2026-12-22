@@ -1,0 +1,37 @@
+Drift status	Description
+DRIFTED
+For stacks: The stack differs, or has drifted, from its expected template configuration. A stack is considered to have drifted if one or more of its resources have drifted.
+For stack instances: A stack instance is considered to have drifted if the stack associated with it has drifted.
+For stack sets: A stack set is considered to have drifted if one or more stack instances has drifted.
+
+NOT_CHECKED
+CloudFormation has not checked if the stack, stack set, or stack instance differs from its expected template configuration.
+
+IN_SYNC
+The current configuration of each supported resource matches its expected template configuration. A stack, stack set, or stack instance with no resources that support drift detection will also have a status of IN_SYNC.
+The following table lists the drift status codes CloudFormation assigns to stack resources.
+
+Resource drift status	Description
+DELETED
+The resource differs from its expected template configuration because the resource has been deleted.
+
+MODIFIED
+The resource differs from its expected template configuration.
+
+NOT_CHECKED
+CloudFormation has not checked if the resource differs from its expected template configuration.
+
+IN_SYNC
+The resource's current configuration matches its expected template configuration.
+The following table lists the difference-type status codes CloudFormation assigns to resource properties that differ from their expected template configuration.
+
+Property difference types	Description
+ADD
+A value has been added to a resource property that's an array or list data type.
+
+REMOVE
+The property has been removed from the current resource configuration.
+
+NOT_EQUAL
+The current property value differs from its expected value as defined in the stack template.
+

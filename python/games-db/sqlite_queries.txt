@@ -1,0 +1,50 @@
+SELECT GameId, GameTitle, LENGTH(GameId) AS id_length
+FROM games
+WHERE LENGTH(GameId) < 9
+ORDER BY id_length, GameId;
+---
+UPDATE games
+SET GameId = 'BLJM60222'
+WHERE GameId = 'BLJM60'
+---
+INSERT OR REPLACE INTO games (
+    GameId, GameTitle, ArcadeGame, Favorite, Played, PSN,
+    Eboot, Icon0, Loader, Param, Pic1, Snd0,
+    Format, Publisher, Genre, Region, ReleaseDate
+) VALUES
+(
+    'BLJM61162', '2014 FIFA World Cup Brazil', 0, 0, 0, 0,
+    'games/2014 FIFA World Cup Brazil [BLJM61162]/USRDIR/EBOOT.BIN',
+    'games/2014 FIFA World Cup Brazil [BLJM61162]/ICON0.PNG',
+    'rpcs3.exe',
+    'games/2014 FIFA World Cup Brazil [BLJM61162]/USRDIR/PARAM.SFO',
+    'games/2014 FIFA World Cup Brazil [BLJM61162]/PIC1.PNG',
+    'games/2014 FIFA World Cup Brazil [BLJM61162]/USRDIR/SND0.AT3',
+    'PlayStation 3', 'Unknown', 'Unknown', 'JP', 'Unknown'
+),
+(
+    'BLJM60222', '2010 FIFA World Cup: Minami Africa Taikai', 0, 0, 0, 0,
+    'games/2010 FIFA World Cup: Minami Africa Taikai [BLJM60222]/PS3_GAME/USRDIR/EBOOT.BIN',
+    'games/2010 FIFA World Cup: Minami Africa Taikai [BLJM60222]/PS3_GAME/ICON0.PNG',
+    'rpcs3.exe',
+    'games/2010 FIFA World Cup: Minami Africa Taikai [BLJM60222]/PS3_GAME/PARAM.SFO',
+    'games/2010 FIFA World Cup: Minami Africa Taikai [BLJM60222]/PS3_GAME/PIC1.PNG',
+    'games/2010 FIFA World Cup: Minami Africa Taikai [BLJM60222]/PS3_GAME/SND0.AT3',
+    'PlayStation 3', 'Unknown', 'Unknown', 'JP', 'Unknown'
+),
+(
+    'BLUS31372', 'K Power Pack', 0, 0, 0, 0,
+    'games/K Power Pack [BLUS31372]/PS3_GAME/USRDIR/EBOOT.BIN',
+    'games/K Power Pack [BLUS31372]/PS3_GAME/ICON0.PNG',
+    'rpcs3.exe',
+    'games/K Power Pack [BLUS31372]/PS3_GAME/PARAM.SFO',
+    'games/K Power Pack [BLUS31372]/PS3_GAME/PIC1.PNG',
+    'games/K Power Pack [BLUS31372]/PS3_GAME/SND0.AT3',
+    'PlayStation 3', 'Unknown', 'Unknown', 'US', 'Unknown'
+);
+---
+DELETE FROM games
+WHERE GameId = 'BLJM61162';
+---
+CREATE INDEX IF NOT EXISTS idx_gameid ON games(GameId);
+---

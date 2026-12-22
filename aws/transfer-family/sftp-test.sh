@@ -1,0 +1,1 @@
+sftp -i <PRIVATE_NON_PRODKEY> aria-non-prod@s-0115b2f187c74ac59.server.transfer.eu-west-1.amazonaws.com

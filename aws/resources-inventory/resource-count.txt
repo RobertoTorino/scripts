@@ -1,0 +1,10 @@
+Supported resources in the list resources command
+https://docs.aws.amazon.com/cloudcontrolapi/latest/userguide/supported-resources.html
+
+It uses the AWS Cloud Control API to list resources.
+Any discovered resource is collected and written to a JSON output file and stored in
+~./cost-explorer/compliance/resources
+
+Syntax is like this:
+
+resources_AWS-ACCOUNT-ID_AWS-ALIAS-NAME_TIMESTAMP.json

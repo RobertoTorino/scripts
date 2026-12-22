@@ -1,0 +1,14 @@
+
+Resources with no default removal policy
+
+Amazon Cognito user pools,
+Amazon DocumentDB database instances,
+Amazon EC2 volumes,
+Amazon OpenSearch Service domains,
+Amazon FSx file systems,
+Amazon SQS queues
+
+
+
+
+

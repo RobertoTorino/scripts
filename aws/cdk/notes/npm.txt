@@ -1,0 +1,21 @@
+// disable warnings in the console
+// console.warn = () => {
+// };
+
+// CURRENT_CDK=$(node -p "require('aws-cdk/package.json').version")
+// LATEST_CDK=$(npm view aws-cdk version)
+
+
+ncu aws-cdk
+npm doctor
+npm ls
+npm outdated aws-cdk
+
+
+
+"npm-ls": "npm ls",
+"npm-ls-all": "npm ls --all",
+"npm-outdated": "npm outdated",
+"npm-outdated-all": "npm outdated -a",
+"npm-outdated-long": "npm outdated -l",
+"npm-view": "npm view aws-cdk-lib",

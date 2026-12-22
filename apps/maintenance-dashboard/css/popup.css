@@ -1,0 +1,42 @@
+/* popup container*/
+.popupClipboard {
+    pointer-events: auto;
+    position: fixed;
+    top: 0;
+    left: 1.5vw;
+    height: 2vw;
+    width: 2vw;
+    display: inline-block;
+    cursor: pointer;
+    z-index: 3;
+    transition: .3s;
+}
+
+/* the popup */
+.popupClipboard .popuptext {
+    visibility: hidden;
+    background-image: url(../../../_shared_assets/images/red-gradient.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-color: #464646FF;
+    box-shadow: 0.105vw 0.105vw 0.262vw rgba(255, 255, 255, 1), 0.525vw 0.525vw 0.787vw rgba(0, 0, 0, 0.5), -0.052vw -0.052vw 1.575vw rgba(0, 0, 0, 0.2);
+    color: rgba(255, 255, 255, 1);
+    left: 10vw;
+    margin-top: 4vw;
+    text-align: left;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1vw;
+    line-height: 1.5vw;
+    border-radius: 0.315vw;
+    position: absolute;
+    padding: 0.8vw;
+    width: 33vw;
+}
+
+/* hide and show the popup */
+.popupClipboard .show {
+    visibility: visible;
+    animation: fadeIn 1s;
+}

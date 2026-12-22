@@ -1,0 +1,106 @@
+{
+  "AWS CloudTrail": {
+    "Amount": "2.2646995",
+    "Unit": "USD"
+  },
+  "AWS Config": {
+    "Amount": "41.287309872",
+    "Unit": "USD"
+  },
+  "AWS Cost Explorer": {
+    "Amount": "0.02",
+    "Unit": "USD"
+  },
+  "AWS Key Management Service": {
+    "Amount": "0.0356410864",
+    "Unit": "USD"
+  },
+  "AWS Lambda": {
+    "Amount": "0.0010919957",
+    "Unit": "USD"
+  },
+  "AWS Secrets Manager": {
+    "Amount": "1.9397969668",
+    "Unit": "USD"
+  },
+  "AWS Security Hub": {
+    "Amount": "10.019943991",
+    "Unit": "USD"
+  },
+  "AWS Step Functions": {
+    "Amount": "0.0096985256",
+    "Unit": "USD"
+  },
+  "Amazon CloudFront": {
+    "Amount": "0.0005638826",
+    "Unit": "USD"
+  },
+  "Amazon DynamoDB": {
+    "Amount": "0.6291159075",
+    "Unit": "USD"
+  },
+  "Amazon EC2 Container Registry (ECR)": {
+    "Amount": "0.765164527",
+    "Unit": "USD"
+  },
+  "EC2 - Other": {
+    "Amount": "0.0028837216",
+    "Unit": "USD"
+  },
+  "Amazon Elastic Compute Cloud - Compute": {
+    "Amount": "0.0000020146",
+    "Unit": "USD"
+  },
+  "Amazon Elastic Container Service": {
+    "Amount": "0.0770019575",
+    "Unit": "USD"
+  },
+  "Amazon Elastic Load Balancing": {
+    "Amount": "17.9824596496",
+    "Unit": "USD"
+  },
+  "Amazon GuardDuty": {
+    "Amount": "1.1428842866",
+    "Unit": "USD"
+  },
+  "Amazon Relational Database Service": {
+    "Amount": "1.2087351741",
+    "Unit": "USD"
+  },
+  "Amazon Route 53": {
+    "Amount": "0.2275023385",
+    "Unit": "USD"
+  },
+  "Amazon Simple Notification Service": {
+    "Amount": "0.0000604164",
+    "Unit": "USD"
+  },
+  "Amazon Simple Queue Service": {
+    "Amount": "0.1470284",
+    "Unit": "USD"
+  },
+  "Amazon Simple Storage Service": {
+    "Amount": "0.3699966407",
+    "Unit": "USD"
+  },
+  "Amazon Virtual Private Cloud": {
+    "Amount": "36.0506636946",
+    "Unit": "USD"
+  },
+  "AmazonCloudWatch": {
+    "Amount": "1.9144495211",
+    "Unit": "USD"
+  },
+  "CloudWatch Events": {
+    "Amount": "0.000005",
+    "Unit": "USD"
+  },
+  "CodeBuild": {
+    "Amount": "6.0085733744",
+    "Unit": "USD"
+  },
+  "Tax": {
+    "Amount": "20.61",
+    "Unit": "USD"
+  }
+}

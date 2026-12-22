@@ -1,0 +1,4 @@
+aws rds describe-engine-default-parameters \
+    --db-parameter-group-family oracle-ee-19 > rds.json
+
+VER_19_0_0_0_2021_10_R1

@@ -1,0 +1,197 @@
+<html lang="en">
+
+<div style="text-align: center;">
+    <h1>AWS Cost Explorer</h1>
+    <hr style="width:25%;"/>
+    <button type="button" onclick="window.location.href = 'php-get-costs.php';
+	">Run script to get the costs!
+    </button>
+</div>
+
+<div style="text-align: center;">
+    <button type="button" onclick="window.location.href = 'php-clear-table.php';">Clear Table</button>
+</div>
+<hr style="width:25%;"/>
+
+<thead>
+<meta charSet="UTF-8">
+<title>AWS Cost Explorer</title>
+<script src="https://code.jquery.com/jquery-3.5.1.js">
+</script>
+
+<!--CSS for styling-->
+<style>
+    table {
+        margin: 0 auto;
+        font-size: small;
+        border: 1px solid black;
+        font-family: Verdana, serif;
+    }
+
+    h1 {
+        text-align: center;
+        color: #060;
+        font-size: large;
+        font-family: 'Gill Sans',
+        'Gill Sans MT', 'Calibri',
+        'Trebuchet MS', 'sans-serif';
+    }
+
+    td {
+        background-color: #e4f5d4;
+        border: 1px solid black;
+    }
+
+    th,
+    td {
+        font-weight: bold;
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+    }
+
+    td {
+        font-weight: lighter;
+    }
+
+    table1 {
+        margin: 0 auto;
+        font-size: small;
+        border: 1px solid black;
+        font-family: verdana, serif;
+    }
+
+    h1 {
+        text-align: center;
+        color: #060;
+        font-size: large;
+        font-family: 'Gill Sans',
+        'Gill Sans MT', ' Calibri',
+        'Trebuchet MS', 'sans-serif';
+    }
+
+    td {
+        background-color: #e4f5d4;
+        border: 1px solid black;
+    }
+
+    th,
+    td {
+        font-weight: bold;
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+    }
+
+    td {
+        font-weight: lighter;
+    }
+</style>
+</thead>
+<table id='tableperiod'>
+
+    <script>
+        $(document).ready(function () {
+            // fetching data
+            $.getJSON("x-period.json", function (data) {
+                let costperiod = '';
+                // iterating over objects
+                $.each(data, function (key, value) {
+                    // construction of rows having data from json object
+                    costperiod += '<tr>';
+                    costperiod += '<td>' + value +'</td>';
+                    costperiod += '</tr>';
+                });
+                $('#tablealias').append(costperiod);
+            });
+        });
+    </script>
+</table>
+
+
+<!--Table construction-->
+<table id='tablealias'>
+    <!--Heading information-->
+    <tr>
+        <th>Cost Period + AWS Account Alias</th>
+    </tr>
+
+    <script>
+        $(document).ready(function () {
+            // fetching data
+            $.getJSON("x-accountAlias.json", function (data) {
+                let alias = '';
+
+                // iterating over objects
+                $.each(data, function (key, value) {
+                    // construction of rows having data from json object
+                    alias += '<tr>';
+                    alias += '<td>' + value +'</td>';
+                    alias += '</tr>';
+                });
+                $('#tablealias').append(alias);
+            });
+        });
+    </script>
+</table>
+
+<h1>AWS Cost Explorer Total Costs</h1>
+<!--Table construction-->
+<table id='tabletotal'>
+    <!--Heading information-->
+    <tr>
+        <th>AWS Account ID</th>
+        <th>Total Amount</th>
+        <th>Value</th>
+    </tr>
+
+    <script>
+            $(document).ready(function () {
+                // fetching data
+                $.getJSON("x-outputTotal.json", function (data) {
+                    let totalcosts = '';
+                    // iterating over objects
+                    $.each(data, function (key, value) {
+                        // construction of rows having data from json object
+                        totalcosts += '<tr>';
+                        totalcosts += '<td>' + key +'</td>';
+                        totalcosts += '<td>' + value.Amount + '</td>';
+                        totalcosts += '<td>' + value.Unit + '</td>';
+                        totalcosts += '</tr>';
+                    });
+                    $('#tabletotal').append(totalcosts);
+                });
+            });
+    </script>
+
+</table>
+<h1>AWS Cost Explorer Details</h1>
+<table id='tabledetail'>
+    <tr>
+        <th>AWS Resource</th>
+        <th>Total Amount</th>
+        <th>Value</th>
+    </tr>
+
+    <script>
+        //function $(document) {}
+        $(document).ready(function () {
+
+            $.getJSON("x-outputDetail.json", function (data) {
+                let detailcosts = '';
+                /*json key/value pair*/
+                $.each(data, function (key, value) {
+                    detailcosts += '<tr>';
+                    detailcosts += '<td>' + key + '</td>';
+                    detailcosts += '<td>' + value.Amount + '</td>';
+                    detailcosts += '<td>' + value.Unit + '</td>';
+                    detailcosts += '</tr>';
+                });
+                $('#tabledetail').append(detailcosts);
+            });
+        });
+    </script>
+</table>
+</tbody>
+</html>
+

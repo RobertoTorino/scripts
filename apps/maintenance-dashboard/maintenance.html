@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html class="notranslate" lang="en" translate="no">
+<meta content="notranslate" name="robots">
+<head>
+    <title>MAINTENANCE</title>
+    <!--Favicons-->
+    <script src="../shared/js/others/favicons.js"></script>
+    <script>addFaviconLinks('../shared/favicon-package');</script>
+    <!--Metadata -->
+    <script src="../shared/js/others/metadata.js"></script>
+    <script>addMetaTags();</script>
+    <!--Google fonts-->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+    <!--stylesheets-->
+    <link href="../shared/css/banners/banner-dashboard.css" rel="stylesheet">
+    <link href="../shared/css/tooltips/tooltip-dashboard.css" rel="stylesheet">
+    <link href="../shared/css/popups/popup-dashboard.css" rel="stylesheet">
+    <link href="../shared/css/main/main-dashboard.css" rel="stylesheet">
+    <!--Libraries-->
+    <script src="../shared/js/others/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<div class="bumpDesignBoxCompliance">
+    <div class="containerPosition">
+        <a class="material-symbols-sharp bannerTooltip" onclick="window.open('../home/home.html')"><span> &nbsp;Home </span>other_houses </a>
+        <a class="material-symbols-sharp bannerTooltip" onclick="popUpFunction()"> <span> &nbsp;&nbsp;Info </span> info</a>
+        <a class="material-symbols-sharp bannerTooltip spin-animation" id="spinner" onclick="location.reload()"> <span> Renew </span>autorenew </a>
+        <a class="material-symbols-sharp bannerTooltip" onclick="setFullScreen()"> <span> &nbsp;&nbsp;&nbsp;&nbsp;FS </span> fullscreen</a>
+        <a class="material-symbols-sharp bannerTooltip localStorageAnimation" id="clearLocalStorage spinning" onclick="location.reload()"> <span> &nbsp;Reset </span> delete_history </a>
+        <a class="bannerTooltip" id="goServerStatus"> <span> </span> </a>
+        <a class="bannerTooltip" id="phpServerStatus"> <span> </span> </a>
+        <a class="bannerTooltip" id="internetStatus"> <span> </span> </a>
+    </div>
+
+    <div class="containerPosition2">
+        <form id="profileForm" method="post"><label class="customLabel" for="selectedValue"></label>
+            <select class="customSelectorCompliance" id="selectedValue" name="choice">
+                <option value="01">LVK-PROD-ADMIN | 314842100699</option>
+                <option value="02">LVK-NONPROD-ADMIN | 801408737207</option>
+                <option value="03">LVK-BUILD-ADMIN | 035288788583</option>
+                <option value="04">LVK-PROD | 314842100699</option>
+                <option value="05">LVK-NONPROD | 801408737207</option>
+                <option value="06">LVK-BUILD | 035288788583</option>
+                <option value="07">TELEPHONY | 284669853159</option>
+                <option value="08">CSS-PROD | 037525244008</option>
+                <option value="09">CSS-NONPROD | 009919116310</option>
+                <option value="10">CSS-BUILD | 144590576402</option>
+                <option value="11">DISTRIBUTIE | 769369456184</option>
+                <option value="12">PARADISE-PROD | 691915824634</option>
+                <option value="13">PARADISE-NONPROD | 715510619576</option>
+                <option value="14">IDE-PROD | 179998496726</option>
+                <option value="15">IDE-NONPROD | 251435566196</option>
+                <option value="16">IDE-BUILD | 277447108860</option>
+                <option value="17">MONITORING-PROD | 912801296442</option>
+                <option value="18">MONITORING-PROD-ADMIN | 912801296442</option>
+                <option value="19">MONITORING-NONPROD
+                <option value="20">CENTRAL-ADMIN | 288936206047</option>
+                <option value="21">SANDBOX-ADMIN | 983082685788</option>
+            </select>
+            <div class="dashboardButton material-symbols-outlined bannerTooltip">
+                <button class="customButton material-symbols-outlined" onclick="profiles()" type="button">
+                    manage_accounts
+                </button>
+            </div>
+            <span> Select AWS Account </span>
+        </form>
+    </div>
+
+    <div class="containerPosition3">
+        <span id="progress" onclick="MeasureConnectionSpeed()"></span>
+    </div>
+
+    <div class="containerPosition4">
+        <span id="currentTime"></span>
+    </div>
+
+    <div class="containerPosition5">
+        <a class="material-symbols-sharp bannerTooltip" onclick="window.open('https://myaccount.google.com/')"> <span> Account </span>person </a>
+        <a class="material-symbols-sharp bannerTooltip" onclick="window.open('../../auth.html')"> <span> &nbsp;&nbsp;Exit </span>logout </a>
+    </div>
+</div>
+
+<div class="part1">
+    <!--Page 1 content goes here.-->
+    <hr class="hrMain"/>
+    <hr class="hrMain"/>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText">SPEEDTEST</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('../maintenance/php/speedtest.php')">
+            <div class="cmdpDescription">
+                <div class="description"> SPEEDTEST</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText">RESIZE IMAGE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.location.assign('../maintenance/php/resize.php')">
+            <div class="cmdpDescription">
+                <div class="description"> RESIZE IMAGE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText">PHP INFO</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer3" onclick="window.location.assign('../maintenance/php/index.php')">
+            <div class="cmdpDescription">
+                <div class="description"> PHP INFO</div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="hrRow"/>
+
+    <!--================================================================-->
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText">RESTART</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('../maintenance/php/restart.php')">
+            <div class="cmdpDescription">
+                <div class="description"> RESTART PHP</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText">NOT FOUND</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.location.assign('../../404/not-found.html')">
+            <div class="cmdpDescription">
+                <div class="description"> PAGE NOT FOUND</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText"> STATUS </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer3" onclick="window.location.assign('https://developer.mozilla.org/en-US/docs/Web/HTTP/Status')">
+            <div class="cmdpDescription">
+                <div class="description"> HTTP STATUS CODES</div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="hrRow"/>
+
+    <!--================================================================-->
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText">VERSIONS</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('maintenance/php/versions.php')">
+            <div class="cmdpDescription">
+                <div class="description"> FILE VERSIONS</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText">PROJECTS</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.location.assign('../maintenance/php/support.php')">
+            <div class="cmdpDescription">
+                <div class="description"> PROJECTS</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText"> WEBSITE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer3" onclick="window.location.assign('https://docs.aws.amazon.com/AmazonS3/latest/userguide/website-hosting-custom-domain-walkthrough.html')">
+            <div class="cmdpDescription">
+                <div class="description"> STATIC WEBSITE</div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="hrRow"/>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText">COUNT </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('php/count-buckets.php')">
+            <div class="cmdpDescription">
+                <div class="description"> COUNT BUCKETS</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText"> TEST </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.location.assign('')">
+            <div class="cmdpDescription">
+                <div class="description"> TEST LAMBDA</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText">UPDATE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer3" onclick="window.location.assign('update.php')">
+            <div class="cmdpDescription">
+                <div class="description"> UPDATE</div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="hrRow"/>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText">NETWORK</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('../maintenance/php/networktest.php')">
+            <div class="cmdpDescription">
+                <div class="description"> NETWORK TEST</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText">CONVERT</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.location.assign('')">
+            <div class="cmdpDescription">
+                <div class="description"> CONVERT CSV TO JSON</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText">EPOCH TIME</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer3" onclick="window.location.assign('')">
+            <div class="cmdpDescription">
+                <div class="description"> CONVERT EPOCH TIME</div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="hrRow"/>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText"> IMAGE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('')">
+            <div class="cmdpDescription">
+                <div class="description"> RANDOMIZE IMAGE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText">SECURITY</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.open('https://docs.google.com/spreadsheets/d/1PGBo1-48KDd9ypvK2_QWnGCHZgvrIQBcTswiRss3WQ8/edit#gid=963968052')">
+            <div class="cmdpDescription">
+                <div class="description"> SECURITY RESULTS</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText">VERSIONS</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+
+        <div class="genericContainer3" onclick="window.open('../maintenance/php/versions.php')">
+            <div class="cmdpDescription">
+                <div class="description"> VERSIONS</div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="hrRow"/>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('../404/404.html')">
+            <div class="cmdpDescription">
+                <div class="description">404</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.location.assign('../authorization/auth.html')">
+            <div class="cmdpDescription">
+                <div class="description">AUTHORIZE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer3" onclick="window.location.assign('https://fast.com/')">
+            <div class="cmdpDescription">
+                <div class="description">INTERNET SPEED TEST</div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="hrRow"/>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.open('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer3" onclick="window.open('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="hrRow"/>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.open('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer3" onclick="window.open('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="hrRow"/>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.open('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer3" onclick="window.open('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <hr class="hrRow"/>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp1">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer" onclick="window.location.assign('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp2">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer2" onclick="window.open('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnOne">
+        <div class="container">
+            <div class="cmdp3">
+                <div class="cmdpText">MAINTENANCE</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="columnTwo">
+        <div class="genericContainer3" onclick="window.open('')">
+            <div class="cmdpDescription">
+                <div class="description"></div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<hr class="hrRow"/>
+
+<div class="part2">
+    <!--Page 2 content goes here.-->
+    <hr class="hrMain"/>
+    <hr class="hrMain"/>
+
+    <hr class="hrRow"/>
+
+</div>
+
+<div class="part3">
+    <!--Page 3 content goes here.-->
+    <hr class="hrMain"/>
+    <hr class="hrMain"/>
+
+    <hr class="hrRow"/>
+
+</div>
+
+<hr class="hrMain"/>
+<hr class="hrMain"/>
+
+<!--<button onclick="hidePart2()">Go to Page 1</button>-->
+<!--<button onclick="hidePart1()">Go to Page 2</button>-->
+<!--<button onclick="showPart3()">Go to Page 3</button>-->
+<div class="pageContainer">
+    <button class="customButton material-symbols-sharp" onclick="hidePart2()" type="button">counter_1</button>
+    <button class="customButton material-symbols-sharp" onclick="hidePart1()" type="button">counter_2</button>
+    <button class="customButton material-symbols-sharp" onclick="showPart3()" type="button">counter_3</button>
+</div>
+
+<div class="copyright" id="copyright"></div>
+
+<!--logic must be placed here-->
+<script src="../shared/js/compliance-dashboard/toggle-fullscreen.js"></script>
+<script src="../shared/js/compliance-dashboard/clear-local-storage.js"></script>
+<script src="../shared/js/compliance-dashboard/endpoint-profiles.js"></script>
+<script src="../shared/js/compliance-dashboard/endpoint-server-status-go.js"></script>
+<script src="../shared/js/compliance-dashboard/copyright.js"></script>
+<script src="../shared/js/compliance-dashboard/new-internet-speedtest.js" type="text/javascript"></script>
+<script src="../shared/js/compliance-dashboard/copy-to-clipboard.js"></script>
+<script src="../shared/js/compliance-dashboard/digital-date-and-time.js"></script>
+<script src="../shared/js/compliance-dashboard/popup.js"></script>
+<script src="../shared/js/compliance-dashboard/multiple-pages.js"></script>
+</body>
+</html>

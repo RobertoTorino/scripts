@@ -1,0 +1,17 @@
+name: SetTagsOnAmiDocument
+description: Set The Correct Tags On The AMI
+schemaVersion: 1.0
+phases:
+  - name: test
+    steps:
+      - name: SetTags
+        action: ExecuteBash
+        inputs:
+          commands:
+            - cd /tmp
+            - hostname -i > privateip.txt
+            - export privateip=$(cat privateip.txt)
+            - instance_json=$(aws ec2 describe-instances --filters Name=private-ip-address,Values=$privateip)
+            - export instance_id=$(echo $instance_json | jq -r .Reservations[].Instances[].InstanceId)
+            - export imageid=$(aws ec2 describe-instances --instance-ids $instance_id --query 'Reservations[*].Instances[*].[ImageId]' --output text)
+            - aws ec2 create-tags --resources $imageid --tags Key=Application,Value=Paradise Key=Stage,Value=PROD 'Key=Squad,Value="Distributie Squad"' Key=Source,Value=ImageBuilder-Pipeline

@@ -1,0 +1,28 @@
+buildBootjarProject.addToRolePolicy(new PolicyStatement({
+    effect: Effect.ALLOW,
+    actions: ["secretsmanager:GetSecretValue"],
+    resources: ["*"]
+}));
+
+"ARTIFACTORY_USERNAME"
+"artifactory:user"
+
+"ARTIFACTORY_PASSWORD"
+"artifactory:password"
+
+DOCKER_LOGIN_USER: "csa/dockerhub:username"
+DOCKER_LOGIN_PASSWORD: "csa/dockerhub:password"
+SNYK_AUTH_TOKEN: "prod/csa_ds/snyk/auth"
+
+secrets-manager:
+DOCKER_LOGIN_USER: "csa/dockerhub:username"
+DOCKER_LOGIN_PASSWORD: "csa/dockerhub:password"
+POSTMAN_API_KEY: "/smoketest/postman:x-api-key"
+
+secrets-manager:
+X_API_KEY: "csa/product-catalog-ui-test/apikey:key"
+CYPRESS_PAID_KEY: "csa/product-catalog-ui-test/cypresskey:product-catalog-cypress-key"
+
+
+
+

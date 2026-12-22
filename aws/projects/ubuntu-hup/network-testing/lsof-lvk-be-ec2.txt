@@ -1,0 +1,25 @@
+The (CLOSED) note from lsof tells you that the TCP connection is in the closed state (has been shut down),
+probably due to the remote end closing the connection.
+The fact that lsof lists the file descriptor means the file descriptor is still open,
+referring to the closed TCP connection.
+There is no file involved to still exist, only the local end of the socket.
+
+wolf003@NLC02FX4SNMD6R ~ % lsof -nP -iTCP@lvkbe.webforms.lvk.dpgmedia.cloud
+
+db-ebab-prod.lvk.dpgmedia.cloud:1521/PROD
+
+lsof -nP -iTCP@db-ebab-prod.lvk.dpgmedia.cloud:1521/PROD
+COMMAND   PID    USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+curl    28583 wolf003    5u  IPv4 0xf06806f502be02df      0t0  TCP 10.5.205.123:62259->10.229.193.134:4443 (CLOSED)
+curl    28627 wolf003    5u  IPv4 0xf06806f5024b3d7f      0t0  TCP 10.5.205.123:62272->10.229.193.134:4443 (CLOSED)
+curl    28629 wolf003    6u  IPv4 0xf06806f502bb42df      0t0  TCP 10.5.205.123:62313->10.229.194.223:4443 (CLOSED)
+curl    29318 wolf003    6u  IPv4 0xf06806f5024b12df      0t0  TCP 10.5.205.123:62401->10.229.193.134:7777 (CLOSED)
+curl    29370 wolf003    6u  IPv4 0xf06806f502bb383f      0t0  TCP 10.5.205.123:62464->10.229.194.223:7777 (CLOSED)
+wolf003@NLC02FX4SNMD6R ~ % sudo lsof -nP -iTCP@lvkbe.webforms.lvk.dpgmedia.cloud
+Password:
+COMMAND   PID    USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+curl    28583 wolf003    5u  IPv4 0xf06806f502be02df      0t0  TCP 10.5.205.123:62259->10.229.193.134:4443 (CLOSED)
+curl    28627 wolf003    5u  IPv4 0xf06806f5024b3d7f      0t0  TCP 10.5.205.123:62272->10.229.193.134:4443 (CLOSED)
+curl    28629 wolf003    6u  IPv4 0xf06806f502bb42df      0t0  TCP 10.5.205.123:62313->10.229.194.223:4443 (CLOSED)
+curl    29318 wolf003    6u  IPv4 0xf06806f5024b12df      0t0  TCP 10.5.205.123:62401->10.229.193.134:7777 (CLOSED)
+curl    29370 wolf003    6u  IPv4 0xf06806f502bb383f      0t0  TCP 10.5.205.123:62464->10.229.194.223:7777 (CLOSED)

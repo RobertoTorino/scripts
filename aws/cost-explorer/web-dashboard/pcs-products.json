@@ -1,0 +1,7254 @@
+[
+  {
+    "id": "DONDD",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "DON",
+      "key": "net.dpgmedia.brand.donaldduck",
+      "name": "Donald Duck"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Donald Duck Dubbelduck",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DON_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wpz_digital_promo_24",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "promo",
+      "name": "Promo"
+    },
+    "descriptor": {
+      "name": "PZC Digitaal Promo (2 jaar)",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "DONDC",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "DON",
+      "key": "net.dpgmedia.brand.donaldduck",
+      "name": "Donald Duck"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Donald Duck + Donald Duck pocket",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DON_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wst_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WST",
+      "key": "net.persgroep.brand.destentor",
+      "name": "de Stentor"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "de Stentor Zaterdag + PDF krant",
+      "description": "zaterdag + digitale krant"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WST_ZDK"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wst_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WST",
+      "key": "net.persgroep.brand.destentor",
+      "name": "de Stentor"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "de Stentor Lang Weekend",
+      "description": "3 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WST_LD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 36.95,
+            "QUARTER": 107.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vk_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "VK",
+      "key": "net.persgroep.brand.vk",
+      "name": "de Volkskrant"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics De Volkskrant Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "VK_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wdg_digital",
+    "version": 3,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-25",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Digitaal",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WDG_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 59.95,
+            "YEAR": 218.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "PZC Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 32.95,
+            "QUARTER": 94.95,
+            "SEMI_YEAR": 185.95,
+            "YEAR": 359.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vk_compleet",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "VK",
+      "key": "net.persgroep.brand.vk",
+      "name": "de Volkskrant"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "de Volkskrant Compleet",
+      "description": "6 dagen print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "VK_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 43.95,
+            "QUARTER": 127.95,
+            "SEMI_YEAR": 248.95,
+            "YEAR": 457.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbs_compleet",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBS",
+      "key": "net.persgroep.brand.destem",
+      "name": "BN DeStem"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "BN DeStem Compleet",
+      "description": "6 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBS_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-08",
+          "rates": {
+            "MONTH": 40.95,
+            "QUARTER": 119.95,
+            "SEMI_YEAR": 235.95,
+            "YEAR": 453.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wtt_digital_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "trial",
+      "name": "Trial"
+    },
+    "descriptor": {
+      "name": "Tubantia Digital Trial"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WTT_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tr_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "TR",
+      "key": "net.persgroep.brand.trouw",
+      "name": "Trouw"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "Trouw Lang Weekend",
+      "description": "3 dagen print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TR_LD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 35.95,
+            "QUARTER": 103.95,
+            "SEMI_YEAR": 203.95,
+            "YEAR": 389.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wdg_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Zaterdag Plus",
+      "description": "1 dag print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WDG_ZD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 26.95,
+            "QUARTER": 78.95,
+            "SEMI_YEAR": 157.95,
+            "YEAR": 304.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbs_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBS",
+      "key": "net.persgroep.brand.destem",
+      "name": "BN DeStem"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics BN DeStem Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBS_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_digital",
+    "version": 4,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "PZC Digitaal",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 59.95,
+            "YEAR": 218.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Zaterdag web & app",
+      "description": "zaterdag + web&app"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_ZWA"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "BGGVG",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-09-15",
+    "source": "SAP",
+    "brand": {
+      "id": "GG",
+      "key": "net.persgroep.brand.goedgevoel",
+      "name": "Goed Gevoel"
+    },
+    "formula": {
+      "id": "GG_COMPLEET",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "GOED GEVOEL",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "GG_COMPLEET"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "ad_compleet",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-23",
+    "source": "ARIA",
+    "brand": {
+      "id": "AD",
+      "key": "net.persgroep.brand.ad",
+      "name": "AD"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "AD Compleet",
+      "description": "6 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "AD_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 37.50,
+            "QUARTER": 111.95,
+            "SEMI_YEAR": 221.95,
+            "YEAR": 417.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "DONDU",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "DON",
+      "key": "net.dpgmedia.brand.donaldduck",
+      "name": "Donald Duck"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Donald Duck Duckdeal",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DON_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wdg_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 32.94,
+            "QUARTER": 94.95,
+            "SEMI_YEAR": 185.95,
+            "YEAR": 359.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tr_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "TR",
+      "key": "net.persgroep.brand.trouw",
+      "name": "Trouw"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "Trouw Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 34.95,
+            "QUARTER": 131.95,
+            "SEMI_YEAR": 250.95,
+            "YEAR": 467.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wst_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WST",
+      "key": "net.persgroep.brand.destentor",
+      "name": "de Stentor"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "de Stentor Zaterdag Print",
+      "description": "WEG Zaterdag\t1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 19.95,
+            "QUARTER": 50.95,
+            "SEMI_YEAR": 100.95,
+            "YEAR": 195.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wdg_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Zaterdag Print",
+      "description": "WEG Zaterdag\t1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 19.95,
+            "QUARTER": 50.95,
+            "SEMI_YEAR": 100.95,
+            "YEAR": 195.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tr_digital",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "TR",
+      "key": "net.persgroep.brand.trouw",
+      "name": "Trouw"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "Trouw Digitaal",
+      "description": "Dagelijks de digitale krant (pdf), onbeperkt toegang tot Trouw.nl en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TR_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-05-05",
+          "rates": {
+            "MONTH": 23.95,
+            "QUARTER": 66.95,
+            "SEMI_YEAR": 135.95,
+            "YEAR": 250.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_digital_promo_12",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "promo",
+      "name": "Promo"
+    },
+    "descriptor": {
+      "name": "PZC Digitaal Promo (1 jaar)",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbs_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBS",
+      "key": "net.persgroep.brand.destem",
+      "name": "BN DeStem"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "BN DeStem Zaterdag Print",
+      "description": "WEG Zaterdag\t1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 19.95,
+            "QUARTER": 50.95,
+            "SEMI_YEAR": 100.95,
+            "YEAR": 195.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "LPREM",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "premium",
+      "name": "Premium"
+    },
+    "descriptor": {
+      "name": "Libelle Premium",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_P"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "LIBBP",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "compleet_puzzelen",
+      "name": "Compleet + Puzzelen"
+    },
+    "descriptor": {
+      "name": "Libelle Compleet + Puzzelen",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "LIBBO",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "bookazines",
+      "name": "Bookazines"
+    },
+    "descriptor": {
+      "name": "Libelle Bookazines",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_C"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wpz_digital_basic_promo",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "promo",
+      "name": "Promo"
+    },
+    "descriptor": {
+      "name": "PZC Digitaal Basis Promo",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95,
+            "QUARTER": 17.95,
+            "SEMI_YEAR": 30.95,
+            "YEAR": 56.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wtt_digital_basic",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "Tubantia Digitaal Basis",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WTT_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95,
+            "QUARTER": 17.95,
+            "SEMI_YEAR": 30.95,
+            "YEAR": 56.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wdg_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Zaterdag web & app",
+      "description": "zaterdag + web&app"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WDG_ZWA"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wst_digital",
+    "version": 3,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-25",
+    "source": "ARIA",
+    "brand": {
+      "id": "WST",
+      "key": "net.persgroep.brand.destentor",
+      "name": "de Stentor"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "de Stentor Digitaal",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WST_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 59.95,
+            "YEAR": 218.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-03-24",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "PZC Zaterdag Plus",
+      "description": "Zaterdagkrant plus digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_D"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-03-24",
+          "rates": {
+            "MONTH": 26.95,
+            "QUARTER": 78.95,
+            "SEMI_YEAR": 157.95,
+            "YEAR": 304.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "LIBBS",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "compleet_bookazines_specials",
+      "name": "Compleet + Bookazines + Specials"
+    },
+    "descriptor": {
+      "name": "Libelle Compleet + Bookazines + Specials",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "tr_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "TR",
+      "key": "net.persgroep.brand.trouw",
+      "name": "Trouw"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "Trouw Zaterdag Print",
+      "description": "1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 21.95,
+            "QUARTER": 62.95,
+            "SEMI_YEAR": 123.95,
+            "YEAR": 227.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tr_digital_basic",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "TR",
+      "key": "net.persgroep.brand.trouw",
+      "name": "Trouw"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "Trouw Digitaal Basis",
+      "description": "Onbeperkt toegang tot Trouw.nl"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TR_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-05-05",
+          "rates": {
+            "MONTH": 11.95,
+            "QUARTER": 31.95,
+            "SEMI_YEAR": 62.95,
+            "YEAR": 112.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wtt_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics Tubantia Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WTT_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "BPRIM",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-09-15",
+    "source": "SAP",
+    "brand": {
+      "id": "PR",
+      "key": "net.persgroep.brand.primo",
+      "name": "Primo"
+    },
+    "formula": {
+      "id": "PR_COMPLEET",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "PRIMO",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "PR_COMPLEET"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wtt_digital",
+    "version": 3,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-25",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "Tubantia Digitaal",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WTT_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 59.95,
+            "YEAR": 218.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "par_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "PAR",
+      "key": "net.persgroep.brand.parool",
+      "name": "Het Parool"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "Het Parool Zaterdag Plus",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "HP_ZD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 26.95,
+            "QUARTER": 79.95,
+            "SEMI_YEAR": 156.95,
+            "YEAR": 313.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wdg_digital_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "trial",
+      "name": "Trial"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Digital Trial"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WDG_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "LIBBA",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "Libelle Digitaal Basis",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_P"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wed_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WED",
+      "key": "net.persgroep.brand.eindhovensdagblad",
+      "name": "Eindhovens Dagblad"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics Eindhovens Dagblad Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WED_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wdg_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Lang Weekend",
+      "description": "3 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WDG_LD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 36.95,
+            "QUARTER": 107.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vk_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "VK",
+      "key": "net.persgroep.brand.vk",
+      "name": "de Volkskrant"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "de Volkskrant Zaterdag Plus",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "VK_ZD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 28.95,
+            "QUARTER": 83.95,
+            "SEMI_YEAR": 164.95,
+            "YEAR": 309.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_digital_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "trial",
+      "name": "Trial"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Digital Trial"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wdg_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Zaterdag + PDF krant",
+      "description": "zaterdag + digitale krant"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WDG_ZDK"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "par_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "PAR",
+      "key": "net.persgroep.brand.parool",
+      "name": "Het Parool"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "Het Parool Zaterdag + PDF krant",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "HP_HPD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 62.95,
+            "SEMI_YEAR": 125.95,
+            "YEAR": 219.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "LIBPB",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "compleet_bookazines",
+      "name": "Compleet + Bookazines"
+    },
+    "descriptor": {
+      "name": "Libelle Compleet + Bookazines",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "DONJR",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-03",
+    "source": "SAP",
+    "brand": {
+      "id": "DON",
+      "key": "net.dpgmedia.brand.donaldduck",
+      "name": "Donald Duck"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Donald Duck Junior",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DDJ_C"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "KATRI",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-03",
+    "source": "SAP",
+    "brand": {
+      "id": "DON",
+      "key": "net.dpgmedia.brand.donaldduck",
+      "name": "Donald Duck"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Katrien",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "KAT_C"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "par_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "PAR",
+      "key": "net.persgroep.brand.parool",
+      "name": "Het Parool"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "Het Parool Lang Weekend",
+      "description": "3 dagen print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "HP_LD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 33.95,
+            "QUARTER": 97.95,
+            "SEMI_YEAR": 193.95,
+            "YEAR": 365.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Zaterdag Plus",
+      "description": "1 dag print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_ZD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 26.95,
+            "QUARTER": 78.95,
+            "SEMI_YEAR": 157.95,
+            "YEAR": 304.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wdg_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics De Gelderlander Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WDG_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbs_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBS",
+      "key": "net.persgroep.brand.destem",
+      "name": "BN DeStem"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "BN DeStem Zaterdag web & app",
+      "description": "zaterdag + web&app"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBS_ZWA"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Zaterdag + PDF krant",
+      "description": "zaterdag + digitale krant"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_ZDK"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_digital_basic_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "trial",
+      "name": "Trial"
+    },
+    "descriptor": {
+      "name": "PZC Digital Basic Trial"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TRIAL_PZ_BASIS_DIGITAAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbs_digital",
+    "version": 4,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-25",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBS",
+      "key": "net.persgroep.brand.destem",
+      "name": "BN DeStem"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "BN DeStem Digitaal",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBS_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 59.95,
+            "YEAR": 218.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wtt_compleet",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Tubantia Compleet",
+      "description": "6 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WTT_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 40.95,
+            "QUARTER": 119.95,
+            "SEMI_YEAR": 235.95,
+            "YEAR": 453.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ad_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "AD",
+      "key": "net.persgroep.brand.ad",
+      "name": "AD"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "AD Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-23",
+          "rates": {
+            "MONTH": 31.95,
+            "QUARTER": 89.95,
+            "SEMI_YEAR": 176.95,
+            "YEAR": 337.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wed_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WED",
+      "key": "net.persgroep.brand.eindhovensdagblad",
+      "name": "Eindhovens Dagblad"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "Eindhovens Dagblad Lang Weekend",
+      "description": "3 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WED_LD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 36.95,
+            "QUARTER": 107.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wed_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WED",
+      "key": "net.persgroep.brand.eindhovensdagblad",
+      "name": "Eindhovens Dagblad"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "Eindhovens Dagblad Zaterdag Plus",
+      "description": "1 dag print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WED_ZD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 26.95,
+            "QUARTER": 78.95,
+            "SEMI_YEAR": 157.95,
+            "YEAR": 304.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wst_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WST",
+      "key": "net.persgroep.brand.destentor",
+      "name": "de Stentor"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "de Stentor Zaterdag web & app",
+      "description": "zaterdag + web&app"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WST_ZWA"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_digital",
+    "version": 4,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-25",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Digitaal",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 59.95,
+            "YEAR": 218.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "BSTRY",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-09-15",
+    "source": "SAP",
+    "brand": {
+      "id": "ST",
+      "key": "net.persgroep.brand.story",
+      "name": "Story"
+    },
+    "formula": {
+      "id": "ST_COMPLEET",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "STORY",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "ST_COMPLEET"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "par_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "PAR",
+      "key": "net.persgroep.brand.parool",
+      "name": "Het Parool"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "Het Parool Zaterdag Print",
+      "description": "1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 19.50,
+            "QUARTER": 57.95,
+            "SEMI_YEAR": 113.95,
+            "YEAR": 220.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wed_compleet",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WED",
+      "key": "net.persgroep.brand.eindhovensdagblad",
+      "name": "Eindhovens Dagblad"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Eindhovens Dagblad Compleet",
+      "description": "6 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WED_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 40.95,
+            "QUARTER": 119.95,
+            "SEMI_YEAR": 235.95,
+            "YEAR": 453.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wst_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WST",
+      "key": "net.persgroep.brand.destentor",
+      "name": "de Stentor"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "de Stentor Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 32.95,
+            "QUARTER": 94.95,
+            "SEMI_YEAR": 185.95,
+            "YEAR": 359.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vk_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "VK",
+      "key": "net.persgroep.brand.vk",
+      "name": "de Volkskrant"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "de Volkskrant Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 34.95,
+            "QUARTER": 104.95,
+            "SEMI_YEAR": 208.95,
+            "YEAR": 417.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "DONAL",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "DON",
+      "key": "net.dpgmedia.brand.donaldduck",
+      "name": "Donald Duck"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Donald Duck",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DON_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wed_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WED",
+      "key": "net.persgroep.brand.eindhovensdagblad",
+      "name": "Eindhovens Dagblad"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "Eindhovens Dagblad Zaterdag web & app",
+      "description": "zaterdag + web&app"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WED_ZWA"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wtt_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "Tubantia Zaterdag + PDF krant",
+      "description": "zaterdag + digitale krant"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WTT_ZDK"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "par_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "PAR",
+      "key": "net.persgroep.brand.parool",
+      "name": "Het Parool"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics Het Parool Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "PAR_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vk_digital",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "VK",
+      "key": "net.persgroep.brand.vk",
+      "name": "de Volkskrant"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "De Volkskrant Digitaal",
+      "description": "Dagelijks de digitale krant (pdf), onbeperkt toegang tot Volkskrant.nl en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "VK_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-05-05",
+          "rates": {
+            "MONTH": 23.95,
+            "QUARTER": 67.95,
+            "SEMI_YEAR": 131.95,
+            "YEAR": 246.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "BHUMN",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-09-15",
+    "source": "SAP",
+    "brand": {
+      "id": "HU",
+      "key": "net.persgroep.brand.humo",
+      "name": "Humo"
+    },
+    "formula": {
+      "id": "HU_COMPLEET",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "HUMO",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "HU_COMPLEET"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "ad_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-23",
+    "source": "ARIA",
+    "brand": {
+      "id": "AD",
+      "key": "net.persgroep.brand.ad",
+      "name": "AD"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "AD Lang Weekend",
+      "description": "3 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "AD_LD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 32.95,
+            "QUARTER": 91.95,
+            "SEMI_YEAR": 182.95,
+            "YEAR": 348.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ad_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "AD",
+      "key": "net.persgroep.brand.ad",
+      "name": "AD"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "AD Zaterdag web & app",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "AD_ZWA"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 22.95,
+            "QUARTER": 66.95,
+            "SEMI_YEAR": 131.95,
+            "YEAR": 242.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_compleet",
+    "version": 5,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "PZC Compleet",
+      "description": "Compleet"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "FOUR_WEEK": 0.00,
+            "MONTH": 40.95,
+            "QUARTER": 119.95,
+            "SEMI_YEAR": 235.95,
+            "YEAR": 453.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "LIBPS",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "compleet_specials",
+      "name": "Compleet + Specials"
+    },
+    "descriptor": {
+      "name": "Libelle Compleet + Specials",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "LIBPU",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "compleet_bookazines_puzzelen",
+      "name": "Compleet + Bookazines + Puzzelen"
+    },
+    "descriptor": {
+      "name": "Libelle Compleet + Bookazines + Puzzelen",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "BHMND",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-09-15",
+    "source": "SAP",
+    "brand": {
+      "id": "HU",
+      "key": "net.persgroep.brand.humo",
+      "name": "Humo"
+    },
+    "formula": {
+      "id": "HI_DIGITAAL",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "HUMO DIGITAAL",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "HI_DIGITAAL"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "LIBPZ",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "puzzelen",
+      "name": "Puzzelen"
+    },
+    "descriptor": {
+      "name": "Libelle Puzzelen",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_C"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "DONPO",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "DON",
+      "key": "net.dpgmedia.brand.donaldduck",
+      "name": "Donald Duck"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Donald Duck pocket",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DON_C"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wbs_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBS",
+      "key": "net.persgroep.brand.destem",
+      "name": "BN DeStem"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "BN DeStem Zaterdag + PDF krant",
+      "description": "zaterdag + digitale krant"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBS_ZDK"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbs_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBS",
+      "key": "net.persgroep.brand.destem",
+      "name": "BN DeStem"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "BN DeStem Lang Weekend",
+      "description": "3 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBS_LD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 36.95,
+            "QUARTER": 107.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "par_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "PAR",
+      "key": "net.persgroep.brand.parool",
+      "name": "Het Parool"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "Het Parool Zaterdag web & app",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      },
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "HP_HZW"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 62.95,
+            "SEMI_YEAR": 125.95,
+            "YEAR": 219.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "DONPR",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "DON",
+      "key": "net.dpgmedia.brand.donaldduck",
+      "name": "Donald Duck"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "Donald Duck Digitaal",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DON_D"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wbd_compleet",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Compleet",
+      "description": "6 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 40.95,
+            "QUARTER": 119.95,
+            "SEMI_YEAR": 235.95,
+            "YEAR": 453.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wst_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WST",
+      "key": "net.persgroep.brand.destentor",
+      "name": "de Stentor"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics de Stentor Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WST_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vk_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "VK",
+      "key": "net.persgroep.brand.vk",
+      "name": "de Volkskrant"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "de Volkskrant Zaterdag + PDF krant",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "VK_VPD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 22.95,
+            "QUARTER": 66.95,
+            "SEMI_YEAR": 130.95,
+            "YEAR": 240.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wed_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WED",
+      "key": "net.persgroep.brand.eindhovensdagblad",
+      "name": "Eindhovens Dagblad"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "Eindhovens Dagblad Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 32.95,
+            "QUARTER": 94.95,
+            "SEMI_YEAR": 185.95,
+            "YEAR": 359.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tr_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "TR",
+      "key": "net.persgroep.brand.trouw",
+      "name": "Trouw"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "Trouw Zaterdag web & app",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TR_TZW"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 22.95,
+            "QUARTER": 66.95,
+            "SEMI_YEAR": 130.95,
+            "YEAR": 240.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_digital_promo",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "promo",
+      "name": "Promo"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Digitaal Promo",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 59.95,
+            "YEAR": 218.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_digital_basic_promo",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "promo",
+      "name": "Promo"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Digitaal Basis Promo",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95,
+            "QUARTER": 17.95,
+            "SEMI_YEAR": 30.95,
+            "YEAR": 56.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wtt_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "Tubantia Zaterdag web & app",
+      "description": "zaterdag + web&app"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WTT_ZWA"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "BDAGA",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-09-15",
+    "source": "SAP",
+    "brand": {
+      "id": "DA",
+      "key": "net.persgroep.brand.dagallemaal",
+      "name": "Dag Allemaal"
+    },
+    "formula": {
+      "id": "DA_COMPLEET",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "DAG ALLEMAAL",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DA_COMPLEET"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "LPRXX",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "premium",
+      "name": "Premium"
+    },
+    "descriptor": {
+      "name": "Libelle Premium",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_P"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wtt_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "Tubantia Zaterdag Plus",
+      "description": "1 dag print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WTT_ZD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 26.95,
+            "QUARTER": 78.95,
+            "SEMI_YEAR": 157.95,
+            "YEAR": 304.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "LIBEL",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Libelle Compleet",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "par_digital",
+    "version": 3,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-25",
+    "source": "ARIA",
+    "brand": {
+      "id": "PAR",
+      "key": "net.persgroep.brand.parool",
+      "name": "Het Parool"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "Het Parool Digitaal",
+      "description": "Dagelijks de digitale krant (pdf), onbeperkt Plus-artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "HP_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 21.95,
+            "QUARTER": 64.95,
+            "SEMI_YEAR": 130.95,
+            "YEAR": 245.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "PZC Zaterdag web & app",
+      "description": "zaterdag + web&app"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_ZWA"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "par_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "PAR",
+      "key": "net.persgroep.brand.parool",
+      "name": "Het Parool"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "Het Parool Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 33.95,
+            "QUARTER": 99.95,
+            "SEMI_YEAR": 182.95,
+            "YEAR": 339.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ad_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "AD",
+      "key": "net.persgroep.brand.ad",
+      "name": "AD"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics Algemeen Dagblad Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "AD_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_digital_basic",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-09",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Digitaal Basis",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95,
+            "QUARTER": 17.95,
+            "SEMI_YEAR": 30.95,
+            "YEAR": 56.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wed_digital",
+    "version": 3,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-25",
+    "source": "ARIA",
+    "brand": {
+      "id": "WED",
+      "key": "net.persgroep.brand.eindhovensdagblad",
+      "name": "Eindhovens Dagblad"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "Eindhovens Dagblad Digitaal",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WED_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 59.95,
+            "YEAR": 218.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wed_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WED",
+      "key": "net.persgroep.brand.eindhovensdagblad",
+      "name": "Eindhovens Dagblad"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "Eindhovens Dagblad Zaterdag Print",
+      "description": "WEG Zaterdag\t1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 19.95,
+            "QUARTER": 50.95,
+            "SEMI_YEAR": 100.95,
+            "YEAR": 195.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Zaterdag Print",
+      "description": "WEG Zaterdag\t1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 19.95,
+            "QUARTER": 50.95,
+            "SEMI_YEAR": 100.95,
+            "YEAR": 195.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wtt_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "Tubantia Lang Weekend",
+      "description": "3 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WTT_LD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 36.95,
+            "QUARTER": 107.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "LISPP",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "compleet_specials_puzzelen",
+      "name": "Compleet + Specials + Puzzelen"
+    },
+    "descriptor": {
+      "name": "Libelle Compleet + Specials + Puzzelen",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "ad_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "AD",
+      "key": "net.persgroep.brand.ad",
+      "name": "AD"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "AD Zaterdag Print",
+      "description": "1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 19.95,
+            "QUARTER": 58.95,
+            "SEMI_YEAR": 110.95,
+            "YEAR": 201.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "PZC Lang Weekend",
+      "description": "3 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": true,
+        "saturday": true
+      },
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_LD"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 36.95,
+            "QUARTER": 107.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tr_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "TR",
+      "key": "net.persgroep.brand.trouw",
+      "name": "Trouw"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "Trouw Zaterdag Plus",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TR_ZD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 26.95,
+            "QUARTER": 80.95,
+            "SEMI_YEAR": 156.95,
+            "YEAR": 309.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbs_digital_basic",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBS",
+      "key": "net.persgroep.brand.destem",
+      "name": "BN DeStem"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "BN DeStem Digitaal Basis",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBS_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95,
+            "QUARTER": 17.95,
+            "SEMI_YEAR": 30.95,
+            "YEAR": 56.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vk_digital_basic",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "VK",
+      "key": "net.persgroep.brand.vk",
+      "name": "de Volkskrant"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "De Volkskrant Digitaal Basis",
+      "description": "Onbeperkt toegang tot Volkskrant.nl"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "VK_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 10.95,
+            "QUARTER": 29.95,
+            "SEMI_YEAR": 59.95,
+            "YEAR": 105.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ad_digital_basic",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "AD",
+      "key": "net.persgroep.brand.ad",
+      "name": "AD"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "Algemeen Dagblad Digitaal Basis",
+      "description": "Onbeperkt Premiumartikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "AD_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-05-05",
+          "rates": {
+            "MONTH": 7.95,
+            "QUARTER": 16.95,
+            "SEMI_YEAR": 31.95,
+            "YEAR": 59.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_digital_basic",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-23",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "PZC Digitaal Basis",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95,
+            "QUARTER": 17.95,
+            "SEMI_YEAR": 30.95,
+            "YEAR": 56.95
+          }
+        }
+      },
+      {
+        "id": "inactive_colofon",
+        "name": "Inactieve colofon",
+        "isInactiveColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ad_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "AD",
+      "key": "net.persgroep.brand.ad",
+      "name": "AD"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "AD Zaterdag Plus",
+      "description": "1 dag print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "AD_ZD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 24.95,
+            "QUARTER": 75.95,
+            "SEMI_YEAR": 150.95,
+            "YEAR": 287.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wtt_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "Tubantia Zaterdag Print",
+      "description": "WEG Zaterdag\t1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 19.95,
+            "QUARTER": 50.95,
+            "SEMI_YEAR": 100.95,
+            "YEAR": 195.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vk_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "VK",
+      "key": "net.persgroep.brand.vk",
+      "name": "de Volkskrant"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "de Volkskrant Lang Weekend",
+      "description": "3 dagen print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "VK_LD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 34.95,
+            "QUARTER": 101.95,
+            "SEMI_YEAR": 198.95,
+            "YEAR": 376.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tr_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "TR",
+      "key": "net.persgroep.brand.trouw",
+      "name": "Trouw"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics Trouw Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TR_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "hln_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "HLN",
+      "key": "net.persgroep.brand.hln",
+      "name": "Het Laatste Nieuws"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics Het Laatste Nieuws Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "HLN_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "BTVFM",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-09-15",
+    "source": "SAP",
+    "brand": {
+      "id": "TV",
+      "key": "net.persgroep.brand.tvfamilie",
+      "name": "TV Familie"
+    },
+    "formula": {
+      "id": "TV_COMPLEET",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "TV FAMILIE",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TV_COMPLEET"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wbs_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBS",
+      "key": "net.persgroep.brand.destem",
+      "name": "BN DeStem"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "BN DeStem Zaterdag Plus",
+      "description": "1 dag print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBS_ZD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 26.95,
+            "QUARTER": 78.95,
+            "SEMI_YEAR": 157.95,
+            "YEAR": 304.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vk_zaterdag_web_app",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "VK",
+      "key": "net.persgroep.brand.vk",
+      "name": "de Volkskrant"
+    },
+    "formula": {
+      "id": "zaterdag_web_app",
+      "name": "Zaterdag web & app"
+    },
+    "descriptor": {
+      "name": "de Volkskrant Zaterdag web & app",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "VK_VZW"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 22.95,
+            "QUARTER": 66.95,
+            "SEMI_YEAR": 130.95,
+            "YEAR": 240.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "PZC Zaterdag Print",
+      "description": "WEG Zaterdag\t1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 19.95,
+            "QUARTER": 50.95,
+            "SEMI_YEAR": 100.95,
+            "YEAR": 195.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "par_digital_basic",
+    "version": 3,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "PAR",
+      "key": "net.persgroep.brand.parool",
+      "name": "Het Parool"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "Het Parool Digitaal Basis",
+      "description": "Onbeperkt Plus-artikelen"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "HP_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 10.95,
+            "QUARTER": 30.95,
+            "SEMI_YEAR": 61.95,
+            "YEAR": 112.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wed_digital_basic",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WED",
+      "key": "net.persgroep.brand.eindhovensdagblad",
+      "name": "Eindhovens Dagblad"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "Eindhovens Dagblad Digitaal Basis",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WED_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95,
+            "QUARTER": 17.95,
+            "SEMI_YEAR": 30.95,
+            "YEAR": 56.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wst_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WST",
+      "key": "net.persgroep.brand.destentor",
+      "name": "de Stentor"
+    },
+    "formula": {
+      "id": "zaterdag",
+      "name": "Zaterdag Plus"
+    },
+    "descriptor": {
+      "name": "de Stentor Zaterdag Plus",
+      "description": "1 dag print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WST_ZD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-20",
+          "rates": {
+            "MONTH": 26.95,
+            "QUARTER": 78.95,
+            "SEMI_YEAR": 157.95,
+            "YEAR": 304.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_digital_basic_promo_12",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "promo",
+      "name": "Promo"
+    },
+    "descriptor": {
+      "name": "PZC Digitaal Basis Promo (1 jaar)",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "LIMAN",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "e_column_manon",
+      "name": "e-column Manon"
+    },
+    "descriptor": {
+      "name": "Libelle e-column Manon",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_P"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wdg_digital_basic_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "trial",
+      "name": "Trial"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Digital Basic Trial"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TRIAL_DG_BASIS_DIGITAAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_digital_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "trial",
+      "name": "Trial"
+    },
+    "descriptor": {
+      "name": "PZC Digital Trial"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "LIBSP",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "specials",
+      "name": "Specials"
+    },
+    "descriptor": {
+      "name": "Libelle Specials",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_C"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wpz_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics PZC Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wtt_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WTT",
+      "key": "net.persgroep.brand.tubantia",
+      "name": "Tubantia"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "Tubantia Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 32.95,
+            "QUARTER": 94.95,
+            "SEMI_YEAR": 185.95,
+            "YEAR": 359.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wdg_digital_basic",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Digitaal Basis",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WDG_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95,
+            "QUARTER": 17.95,
+            "SEMI_YEAR": 30.95,
+            "YEAR": 56.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics Brabants Dagblad Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wed_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WED",
+      "key": "net.persgroep.brand.eindhovensdagblad",
+      "name": "Eindhovens Dagblad"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "Eindhovens Dagblad Zaterdag + PDF krant",
+      "description": "zaterdag + digitale krant"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WED_ZDK"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "LIBDP",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "LIB",
+      "key": "net.dpgmedia.brand.libelle",
+      "name": "Libelle"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "Libelle Digitaal",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "LIB_D"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "DONMK",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-03",
+    "source": "SAP",
+    "brand": {
+      "id": "DON",
+      "key": "net.dpgmedia.brand.donaldduck",
+      "name": "Donald Duck"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Donald Duck De hele Mikmak",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DON_CD"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wpz_digital_basic_promo_6",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "promo",
+      "name": "Promo"
+    },
+    "descriptor": {
+      "name": "PZC Digitaal Basis Promo (Half jaar)",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "dm_topics_trial",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "ARIA",
+    "brand": {
+      "id": "DM",
+      "key": "net.persgroep.brand.demorgen",
+      "name": "De Morgen"
+    },
+    "formula": {
+      "id": "topics_trial",
+      "name": "Topics proef"
+    },
+    "descriptor": {
+      "name": "Topics De Morgen Proef"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DM_TOPICS_TRIAL"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2021-01-01",
+          "rates": {
+            "MONTH": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tr_compleet",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "TR",
+      "key": "net.persgroep.brand.trouw",
+      "name": "Trouw"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Trouw Compleet",
+      "description": "6 dagen print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TR_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 44.95,
+            "QUARTER": 131.95,
+            "SEMI_YEAR": 250.95,
+            "YEAR": 467.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "PZC Zaterdag + PDF krant",
+      "description": "zaterdag + digitale krant"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_ZDK"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wst_digital_basic",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WST",
+      "key": "net.persgroep.brand.destentor",
+      "name": "de Stentor"
+    },
+    "formula": {
+      "id": "digital_basic",
+      "name": "Digitaal Basis"
+    },
+    "descriptor": {
+      "name": "de Stentor Digitaal Basis",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WST_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95,
+            "QUARTER": 17.95,
+            "SEMI_YEAR": 30.95,
+            "YEAR": 56.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "BTEVE",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-09-15",
+    "source": "SAP",
+    "brand": {
+      "id": "TB",
+      "key": "net.persgroep.brand.tvblad",
+      "name": "Teve-blad"
+    },
+    "formula": {
+      "id": "TB_COMPLEET",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "TEVEBLAD",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TB_COMPLEET"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "par_compleet",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "PAR",
+      "key": "net.persgroep.brand.parool",
+      "name": "Het Parool"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Het Parool Compleet",
+      "description": "6 dagen print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "HP_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 39.95,
+            "QUARTER": 115.95,
+            "SEMI_YEAR": 229.95,
+            "YEAR": 433.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ad_digital",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "AD",
+      "key": "net.persgroep.brand.ad",
+      "name": "AD"
+    },
+    "formula": {
+      "id": "digital",
+      "name": "Digitaal"
+    },
+    "descriptor": {
+      "name": "Algemeen Dagblad Digitaal",
+      "description": "Dagelijks de digitale krant (pdf), onbeperkt Premiumartikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "AD_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-05-05",
+          "rates": {
+            "MONTH": 21.95,
+            "QUARTER": 66.95,
+            "SEMI_YEAR": 128.95,
+            "YEAR": 234.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vk_print_zaterdag",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "VK",
+      "key": "net.persgroep.brand.vk",
+      "name": "de Volkskrant"
+    },
+    "formula": {
+      "id": "print_zaterdag",
+      "name": "Zaterdag Print"
+    },
+    "descriptor": {
+      "name": "de Volkskrant Zaterdag Print",
+      "description": "1 dag print"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-21",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 58.95,
+            "SEMI_YEAR": 114.95,
+            "YEAR": 219.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ad_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "AD",
+      "key": "net.persgroep.brand.ad",
+      "name": "AD"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "AD Zaterdag + PDF krant",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "AD_PDF"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 22.95,
+            "QUARTER": 66.95,
+            "SEMI_YEAR": 131.95,
+            "YEAR": 242.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_digital_promo",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "promo",
+      "name": "Promo"
+    },
+    "descriptor": {
+      "name": "PZC Digitaal Promo",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95,
+            "QUARTER": 59.95,
+            "YEAR": 218.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_digital_promo_36",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "promo",
+      "name": "Promo"
+    },
+    "descriptor": {
+      "name": "PZC Digitaal Promo (3 jaar)",
+      "description": "Dagelijks de digitale krant, onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_D"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 20.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbd_lang_weekend",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "lang_weekend",
+      "name": "Lang Weekend"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Lang Weekend",
+      "description": "3 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WBD_LD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 36.95,
+            "QUARTER": 107.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "DONEX",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2021-07-15",
+    "source": "SAP",
+    "brand": {
+      "id": "DON",
+      "key": "net.dpgmedia.brand.donaldduck",
+      "name": "Donald Duck"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "Donald Duck Extra",
+      "description": ""
+    },
+    "communication": {
+      "sendContractConfirmationEmail": false
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "DDE_C"
+      }
+    ],
+    "rateGroups": []
+  },
+  {
+    "id": "wbd_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBD",
+      "key": "net.persgroep.brand.brabantsdagblad",
+      "name": "Brabants Dagblad"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "Brabants Dagblad Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 32.95,
+            "QUARTER": 94.95,
+            "SEMI_YEAR": 185.95,
+            "YEAR": 359.05
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wpz_digital_basic_promo_1",
+    "version": 2,
+    "status": "PUBLISHED",
+    "startDate": "2021-11-29",
+    "source": "ARIA",
+    "brand": {
+      "id": "WPZ",
+      "key": "net.persgroep.brand.pzc",
+      "name": "PZC"
+    },
+    "formula": {
+      "id": "promo",
+      "name": "Promo"
+    },
+    "descriptor": {
+      "name": "PZC Digitaal Basis Promo (1 maand)",
+      "description": "Onbeperkt PREMIUM artikelen en Topics"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WPZ_P"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-01-01",
+          "rates": {
+            "MONTH": 7.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wdg_compleet",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WDG",
+      "key": "net.persgroep.brand.degelderlander",
+      "name": "De Gelderlander"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "De Gelderlander Compleet",
+      "description": "6 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WDG_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 40.95,
+            "QUARTER": 119.95,
+            "SEMI_YEAR": 235.95,
+            "YEAR": 453.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wbs_week_print_only",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "WBS",
+      "key": "net.persgroep.brand.destem",
+      "name": "BN DeStem"
+    },
+    "formula": {
+      "id": "week_print_only",
+      "name": "Week-print only (6 dagen print)"
+    },
+    "descriptor": {
+      "name": "BN DeStem Week-print only (6 dagen print)",
+      "description": "6 dagen print only"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-15",
+          "rates": {
+            "MONTH": 32.95,
+            "QUARTER": 94.95,
+            "SEMI_YEAR": 185.95,
+            "YEAR": 359.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tr_zaterdag_pdf",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-22",
+    "source": "ARIA",
+    "brand": {
+      "id": "TR",
+      "key": "net.persgroep.brand.trouw",
+      "name": "Trouw"
+    },
+    "formula": {
+      "id": "zaterdag_pdf",
+      "name": "Zaterdag + PDF krant"
+    },
+    "descriptor": {
+      "name": "Trouw Zaterdag + PDF krant",
+      "description": "1 dag print + 6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": false,
+        "tuesday": false,
+        "wednesday": false,
+        "thursday": false,
+        "friday": false,
+        "saturday": true
+      },
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "TR_TPD"
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-06-21",
+          "rates": {
+            "MONTH": 22.95,
+            "QUARTER": 66.95,
+            "SEMI_YEAR": 130.95,
+            "YEAR": 240.95
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wst_compleet",
+    "version": 1,
+    "status": "PUBLISHED",
+    "startDate": "2022-06-14",
+    "source": "ARIA",
+    "brand": {
+      "id": "WST",
+      "key": "net.persgroep.brand.destentor",
+      "name": "de Stentor"
+    },
+    "formula": {
+      "id": "compleet",
+      "name": "Compleet"
+    },
+    "descriptor": {
+      "name": "de Stentor Compleet",
+      "description": "6 dagen print+6 dagen digitaal"
+    },
+    "communication": {
+      "sendContractConfirmationEmail": true
+    },
+    "deliveryInfo": "test",
+    "services": [
+      {
+        "serviceType": "digital_fulfilment",
+        "temptationFormula": "WST_CD"
+      },
+      {
+        "serviceType": "paper_fulfilment",
+        "monday": true,
+        "tuesday": true,
+        "wednesday": true,
+        "thursday": true,
+        "friday": true,
+        "saturday": true
+      }
+    ],
+    "rateGroups": [
+      {
+        "id": "colofon",
+        "name": "Colofon",
+        "isColofon": true,
+        "currentRate": {
+          "startDate": "2022-04-14",
+          "rates": {
+            "MONTH": 40.95,
+            "QUARTER": 119.95,
+            "SEMI_YEAR": 235.95,
+            "YEAR": 453.95
+          }
+        }
+      }
+    ]
+  }
+]

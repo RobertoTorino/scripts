@@ -1,0 +1,214 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: 'Creates Nginx environment which serves static files and proxies requests to the API Gateway of DPOST'
+
+Parameters:
+  EnvironmentType:
+    Description: Type of environment (allowed values are PROD or NONPROD)
+    Type: String
+    Default: non-prod
+    AllowedValues:
+      - prod
+      - non-prod
+  AmazonLinuxAmi:
+    Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
+    Description: "Specifies the AMI to be used for container instances."
+    Default: /aws/service/ami-amazon-linux-latest/amzn2-ami-hvm-x86_64-gp2
+
+Mappings:
+  EnvironmentMap:
+    prod:
+      VPCId: vpc-799eae1e
+      VPCCidr: 10.0.0.0/8
+      PrivateSubnets: [subnet-e2d2f485,subnet-86416acf,subnet-9c0567c7]
+      SSLCertificateId: arn:aws:acm:eu-west-1:978605098368:certificate/990eb2f9-dd87-449a-8633-74c9e5708591
+      InstanceType: t2.nano
+      MinInstances: 1
+      MaxInstances: 2
+      DesiredCapacity: 2
+      ELBScheme: internal
+      ELBSubnets: [subnet-e2d2f485,subnet-86416acf,subnet-9c0567c7]
+      Route53AliasName: oplage-proxy.prd.oplage.persgroep.cloud.
+    non-prod:
+      VPCId: vpc-8f94fde8
+      VPCCidr: 10.0.0.0/8
+      PrivateSubnets: [subnet-6dacca0a,subnet-1d0d6454,subnet-e8a103b3]
+      SSLCertificateId: arn:aws:acm:eu-west-1:978605098368:certificate/75c1cb84-2327-49ed-8a65-dbc40427b440
+      InstanceType: t2.nano
+      MinInstances: 1
+      MaxInstances: 1
+      DesiredCapacity: 1
+      ELBScheme: "internal"
+      ELBSubnets: [subnet-6dacca0a,subnet-1d0d6454,subnet-e8a103b3]
+      Route53AliasName: oplage-proxy.oplage.persgroep.cloud.
+
+Conditions:
+  EnvironmentIsProd: !Equals [ !Ref EnvironmentType, prod ]
+  EnvironmentIsNonProd: !Not [ !Equals [ !Ref EnvironmentType, prod ] ]
+
+Resources:
+
+  SgElbNginx:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: !Sub SG for ELB Oplage Proxy Nginx ${EnvironmentType}.
+      VpcId: !FindInMap [EnvironmentMap, !Ref EnvironmentType, VPCId]
+      SecurityGroupIngress:
+        # ELBScheme internal is used so it's only accessible from internal network
+        - IpProtocol: tcp
+          FromPort: 443
+          ToPort: 443
+          CidrIp: 0.0.0.0/0
+        - IpProtocol: tcp
+          FromPort: 443
+          ToPort: 443
+          CidrIpv6: '::/0'
+        - IpProtocol: tcp
+          FromPort: 80
+          ToPort: 80
+          CidrIp:  0.0.0.0/0
+        - IpProtocol: tcp
+          FromPort: 80
+          ToPort: 80
+          CidrIp: !FindInMap [EnvironmentMap, !Ref EnvironmentType, VPCCidr]
+      Tags:
+        - Key: Name
+          Value: !Sub sg-elb-oplage-proxy-nginx-${EnvironmentType}
+
+  SgEc2Nginx:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: !Sub SG for EC2 Oplage Proxy Nginx ${EnvironmentType}.
+      VpcId: !FindInMap [EnvironmentMap, !Ref EnvironmentType, VPCId]
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 80
+          ToPort: 80
+          SourceSecurityGroupId: !Ref SgElbNginx
+        - IpProtocol: tcp
+          FromPort: 80
+          ToPort: 80
+          CidrIp: !FindInMap [EnvironmentMap, !Ref EnvironmentType, VPCCidr]
+        - IpProtocol: tcp
+          FromPort: 80
+          ToPort: 80
+          CidrIp: 0.0.0.0/0
+        - IpProtocol: tcp
+          FromPort: 443
+          ToPort: 443
+          CidrIp: 0.0.0.0/0
+      Tags:
+        - Key: Name
+          Value: !Sub sg-ec2-oplage-proxy-nginx-${EnvironmentType}
+
+  ElbNginx:
+    Type: AWS::ElasticLoadBalancing::LoadBalancer
+    Properties:
+      SecurityGroups:
+        - !Ref SgElbNginx
+      Subnets: !FindInMap [EnvironmentMap, !Ref EnvironmentType, ELBSubnets]
+      Scheme: !FindInMap [EnvironmentMap, !Ref EnvironmentType, ELBScheme]
+      LoadBalancerName: !Sub elb-oplage-proxy-nginx-${EnvironmentType}
+      Listeners:
+        - LoadBalancerPort: 80
+          InstancePort: 80
+          Protocol: HTTP
+      HealthCheck:
+        Target: TCP:80
+        HealthyThreshold: 3
+        UnhealthyThreshold: 5
+        Interval: 30
+        Timeout: 5
+      CrossZone: true
+      ConnectionDrainingPolicy:
+        Enabled: true
+        Timeout: 60
+      Tags:
+        - Key: Name
+          Value: !Sub elb-oplage-proxy-nginx-${EnvironmentType}
+
+  OplageProxyInstanceProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Path: /
+      Roles:
+        - !Ref OplageProxyInstanceProfileRole
+
+  OplageProxyInstanceProfileRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: 2012-10-17
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service:
+                - ec2.amazonaws.com
+            Action:
+              - sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore
+
+  OplageProxyInstanceProfilePolicy:
+    Type: AWS::IAM::Policy
+    Properties:
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Action:
+              - 's3:ListBucket'
+            Resource: 'arn:aws:s3:::cs-falcon-installers-repository-prod-034859948244-cf'
+          - Effect: Allow
+            Action:
+              - 's3:GetObject'
+            Resource: 'arn:aws:s3:::cs-falcon-installers-repository-prod-034859948244-cf/*'
+      PolicyName: "AllowToCrowdStrikeS3"
+      Roles:
+        - !Ref OplageProxyInstanceProfileRole
+
+  AsLnCfgNginx:
+    Type: AWS::AutoScaling::LaunchConfiguration
+    Properties:
+      MetadataOptions:
+        HttpTokens: required
+        HttpEndpoint: enabled
+      InstanceMonitoring: false
+      IamInstanceProfile: !Ref OplageProxyInstanceProfile
+      KeyName: oplageKey
+      ImageId: !Ref AmazonLinuxAmi
+      SecurityGroups:
+        - !Ref SgEc2Nginx
+      InstanceType: !FindInMap [EnvironmentMap, !Ref EnvironmentType, InstanceType]
+
+  AsGrpNginx:
+    Type: AWS::AutoScaling::AutoScalingGroup
+    Properties:
+      LaunchConfigurationName: !Ref AsLnCfgNginx
+      MinSize: !FindInMap [EnvironmentMap, !Ref EnvironmentType, MinInstances]
+      MaxSize: !FindInMap [EnvironmentMap, !Ref EnvironmentType, MaxInstances]
+      DesiredCapacity: !FindInMap [EnvironmentMap, !Ref EnvironmentType, DesiredCapacity]
+      LoadBalancerNames:
+        - !Ref ElbNginx
+      VPCZoneIdentifier: !FindInMap [EnvironmentMap, !Ref EnvironmentType, PrivateSubnets]
+      HealthCheckType: ELB
+      HealthCheckGracePeriod: 300
+      Tags:
+        - Key: Name
+          Value: !Sub oplage-proxy-nginx-${EnvironmentType}
+          PropagateAtLaunch: true
+    UpdatePolicy:
+      AutoScalingReplacingUpdate:
+        WillReplace: true
+
+  Route53Alias:
+    Type: AWS::Route53::RecordSet
+    Properties:
+      Name: !FindInMap [EnvironmentMap, !Ref EnvironmentType, Route53AliasName]
+      HostedZoneName: oplage.persgroep.cloud.
+      Type: A
+      AliasTarget:
+        DNSName: !GetAtt ElbNginx.DNSName
+        HostedZoneId: !GetAtt ElbNginx.CanonicalHostedZoneNameID
+    DependsOn: ElbNginx
+
+

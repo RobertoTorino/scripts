@@ -1,0 +1,99 @@
+name: ConnectivityTestDocument
+description: Connectivity tests for an EC2 instance built by EC2 Image Builder
+schemaVersion: 1.0
+phases:
+  - name: test
+    steps:
+      - name: TestConnectivity
+        action: ExecuteBash
+        inputs:
+          commands:
+            - |
+              # Initialize flag
+              FAILURE_FOUND=false
+              TIMEOUT_DURATION=2
+              LOG_FILE="/var/log/connections-test-results.log"
+              echo "Starting EC2 Connectivity Tests - $(date)" > "$LOG_FILE"
+              # Logging function
+              log_result() {
+                echo -e "$(date '+%Y-%m-%d %H:%M:%S') - $1" | tee -a "$LOG_FILE"
+              }
+
+              # EC2 Instance Connectivity Test
+              HUP_A="10.232.40.112"
+              HUP_B="10.232.40.114"
+              HUP_C="10.232.40.116"
+              BATCH_SERVER="10.232.41.182"
+              TCP_PORT="22"
+              TCP_PORT_BATCH_SERVER="18080"
+              
+              # RDS Instance Connectivity Test
+              RDS_PARADISE_PROD="prod-oracle.c1ua0oc3ggpg.eu-west-1.rds.amazonaws.com"
+              RDS_PORT="1521"
+
+              # Function to check DNS resolution
+              check_node_dns() {
+                local target=$1
+                local description=$2
+                log_result "Checking DNS resolution for $description ($target)."
+                if ! dig -x $target +short >/dev/null 2>&1; then
+                  log_result "FAILURE: DNS resolution failed for $description ($target)."
+                  FAILURE_FOUND=true
+                else
+                  log_result "SUCCESS: DNS resolution for $description ($target) is working."
+                fi
+              }
+              
+              # Function to check RDS DNS resolution
+              check_rds_dns() {
+                local target=$1
+                local description=$2
+                log_result "Checking DNS resolution for $description ($target)."
+                if ! dig $target +short >/dev/null 2>&1; then
+                  log_result "FAILURE: DNS resolution failed for $description ($target)."
+                  FAILURE_FOUND=true
+                else
+                  log_result "SUCCESS: DNS resolution for $description ($target) is working."
+                  log_result "The IP-address for $description is $(dig "$target" +short)"
+                fi
+              }
+
+              # Function to check TCP connectivity
+              check_connectivity() {
+                local target=$1
+                local port=$2
+                local description=$3
+                log_result "Testing TCP connectivity to $description ($target) on port $port."
+                if timeout "$TIMEOUT_DURATION" nc -zv "$target" "$port" >/dev/null 2>&1; then
+                  log_result "SUCCESS: $description ($target) is reachable on port $port."
+                else
+                  log_result "FAILURE: $description ($target) is not reachable on port $port."
+                  FAILURE_FOUND=true
+                fi
+              }
+
+              check_node_dns "$HUP_A" "HUP-A"
+              check_connectivity "$HUP_A" "$TCP_PORT" "HUP-A"
+
+              check_node_dns "$HUP_B" "HUP-B"
+              check_connectivity "$HUP_B" "$TCP_PORT" "HUP-B"
+
+              check_node_dns "$HUP_C" "HUP-C"
+              check_connectivity "$HUP_C" "$TCP_PORT" "HUP-C"
+
+              check_node_dns "$BATCH_SERVER" "BATCH-SERVER"
+              check_connectivity "$BATCH_SERVER" "$TCP_PORT_BATCH_SERVER" "BATCH-SERVER"
+
+              check_node_dns "$ACC_BATCH_SERVER" "ACC-BATCH-SERVER"
+              check_connectivity "$ACC_BATCH_SERVER" "$TCP_PORT_BATCH_SERVER" "ACC-BATCH-SERVER"
+              
+              check_rds_dns "$RDS_PARADISE_PROD" "PARADISE-PROD-RDS"
+              check_connectivity "$RDS_PARADISE_PROD" "$RDS_PORT" "PARADISE-PROD-RDS"
+
+              log_result "All tests completed. Review results in $LOG_FILE."
+              
+              if [ "$FAILURE_FOUND" = true ]; then
+                log_result "FAILURE: Some tests did not pass. Please review the failures and address them."
+              else
+                log_result "SUCCESS: All tests passed successfully."
+              fi

@@ -1,0 +1,38 @@
+I'm a bit stuck here for some reason this does not work, trying to create a new A.Record in a hosted zone: 
+it's for a domainname for a loadbaIancer with a prod and nonprod domainname. 
+I have another project where the same logic is applied and that works.
+
+export enum Environment {
+    PROD = 'prod',
+    NON_PROD = 'non-prod'
+}
+
+
+const recordName = props?.environment != Environment.PROD ?
+    `${props.environment}.my.domain.cloud.`:
+    `${props.environment}.my.domain.cloud.`
+
+new RecordSet(this, "route53RecordSet", {
+    comment: `route53 recordset for my app`,
+    zone: hostedZone,
+    recordName: recordName,
+    recordType: RecordType.A,
+    target: RecordTarget.fromAlias({
+        bind: (): AliasRecordTargetConfig => ({
+            dnsName: loadBalancerDnsName,
+            hostedZoneId: hostedZoneId
+        })
+    })
+});
+this is the error when deploying:
+CREATE_FAILED | AWS::Route53::RecordSet | route53RecordSet
+[Tried to create an alias that targets internal-13f8g54nn8cfb-4008.eu-west-1.elb.amazonaws.com., type A in zone Z01234567890,
+but the alias target name does not lie within the target zone,
+Tried to create an alias that targets internal-13f8g54nn8cfb-4008.eu-west-1.elb.amazonaws.com., type A in zone Z01234567890, but that target was not found]
+
+
+You may have used the same hostedZoneId for your alias target as the zone that contains your alias record. 
+You need to point your alias to the hosted zone containing the load balancer's dns record. 
+You can find that in the web console.
+
+

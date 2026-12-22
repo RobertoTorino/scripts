@@ -1,0 +1,41 @@
+snyk log4shell
+
+Any use of the Java log4j (“jar” file) with versions > 2.0 < 2.17 (*)
+Missing just one log4j vulnerability can be disastrous.
+
+(*) Earlier 2.15 was announced as the fixed version - but new research showed that not all of the risks were mitigated in the 2.15 version
+How to find/identify the vulnerable log4j library? (see also confluence for updates)
+Here are some reliable methods to identify if the vulnerable library exists on your systems. Other methods might exist.
+
+LINUX:
+Use below commands to find instances of the log4j library
+As a root/sudo privileged user that has access to the complete filesystem
+
+ps aux | egrep '[l]og4j'
+find / -iname "log4j*"
+lsof | grep log4j
+grep -r --include *.[wj]ar "JndiLookup.class" / 2>&1 | grep matches
+
+WINDOWS:
+Use below Powershell command
+
+Execute this command for all drives. So be sure to run this command  for C:\ , D:\ , E:\ , …
+With a user having administrator level access to the complete filesystem
+
+Get-ChildItem "*log4j*.jar" -Path C:\ -Recurse -ErrorAction SilentlyContinue
+
+GIT REPOSITORY:
+Please make sure that your repositories are linked to Snyk in order to have an accurate overview about the vulnerability.
+
+WHAT IF I DISCOVER A VULNERABLE VERSION? ( LOG4J > 2.0 < 2.16 )
+Inform Security area and provide all relevant details such as: business application, impacted systems, log4j versions, hosting location, technical contact, …
+Don’t start any replacement/recovery actions before Security has been involved. With Security expertise it needs to be carefully investigated what was the risk / impact. It is important no steps are skipped and forensic evidence is safeguarded
+
+If the system processes requests from outside of our network - please immediately isolate  the service, making use of log4j, from the network  ( examples of such systems: api’s, public web servers, ftp, smtp, .. )
+
+HOW TO CONTACT SECURITY?
+Through slack “#security-issues” or “#log4j-vulnerability-p1”
+Call or contact: https://sites.lumapps.com/a/persgroep/buzz/vind-je-collega
+CISO Thomas Colyn
+PO InfraSec Joachim Claeys
+PO AppSec Kaan Dolgun

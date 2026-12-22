@@ -1,0 +1,2 @@
+#pre or post in cdk.json:
+"app": "sh cdk.version pre && npx ts-node bin/stacks.ts && sh cdk.sh post"

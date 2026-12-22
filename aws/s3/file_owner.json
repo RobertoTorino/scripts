@@ -1,0 +1,16 @@
+{
+    "Owner": {
+        "DisplayName": "aws-acc-1136",
+        "ID": "bccd3401ab0854dc44041bc24f6fe7e1fdcccf9b5dfeb216fdffbd2ae3d6fff8"
+    },
+    "Grants": [
+        {
+            "Grantee": {
+                "DisplayName": "aws-acc-1136",
+                "ID": "bccd3401ab0854dc44041bc24f6fe7e1fdcccf9b5dfeb216fdffbd2ae3d6fff8",
+                "Type": "CanonicalUser"
+            },
+            "Permission": "FULL_CONTROL"
+        }
+    ]
+}

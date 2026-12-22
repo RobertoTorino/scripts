@@ -1,0 +1,36 @@
+#{
+#"_index": "logs-2022.06.17",
+#"_type": "logEvent",
+#"_id": "36918107109895018472895329951226788687018735572211924994",
+#"_version": 1,
+#"_score": null,
+#"_source": {
+#"timestamp": "2022-06-17 13:26:17.564",
+#"level": "INFO",
+#"thread": "http-nio-8080-exec-5",
+#"mdc": {
+#"trace_id": "e283c76b-9ee6-488f-8e3d-d6b48b86cf8a",
+#"brand": "ad",
+#"application_key": "MyAccount"
+#},
+#"logger": "net.persgroep.s2.shared.sources.SubscriptionService",
+#"message": "Fetching multiple subscriptions from Source systems []",
+#"context": "default",
+#"appname": "s2",
+#"environment": "PROD",
+#"@id": "36918107109895018472895329951226788687018735572211924994",
+#"@timestamp": "2022-06-17T11:26:17.564Z",
+#"@message": "{\"timestamp\":\"2022-06-17 13:26:17.564\",\"level\":\"INFO\",\"thread\":\"http-nio-8080-exec-5\",\"mdc\":{\"trace_id\":\"e283c76b-9ee6-488f-8e3d-d6b48b86cf8a\",\"brand\":\"ad\",\"application_key\":\"MyAccount\"},\"logger\":\"net.persgroep.s2.shared.sources.SubscriptionService\",\"message\":\"Fetching multiple subscriptions from Source systems []\",\"context\":\"default\",\"appname\":\"s2\",\"environment\":\"PROD\"}",
+#"@owner": "978605098368",
+#"@log_group": "ecsprd-/var/log/ecs/subscription-service.log",
+#"@log_stream": "ecs/subscription-service/853088d2f375483aa6893a2209840e76"
+#},
+#"fields": {
+#"@timestamp": [
+#"2022-06-17T11:26:17.564Z"
+#]
+#},
+#"sort": [
+#1655465177564
+#]
+#}

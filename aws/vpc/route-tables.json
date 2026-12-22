@@ -1,0 +1,412 @@
+[
+    {
+        "ID": "rtb-0aa8e54b28b0a1be4",
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.228.192.0/22",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "0.0.0.0/0",
+                "TransitGatewayId": "tgw-04ece9a5cefc9ec88",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6da54004",
+                "GatewayId": "vpce-0a583af3d4e1e2f31",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6fa54006",
+                "GatewayId": "vpce-0e59ab6b5d68f871b",
+                "Origin": "CreateRoute",
+                "State": "active"
+            }
+        ],
+        "Associations": [
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-05e49cc34155ecad7",
+                "RouteTableId": "rtb-0aa8e54b28b0a1be4",
+                "SubnetId": "subnet-05ddb8934f62496d4",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            }
+        ]
+    },
+    {
+        "ID": "rtb-0b2fed1323d40c1c8",
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.224.40.0/22",
+                "TransitGatewayId": "tgw-04ece9a5cefc9ec88",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "10.229.192.0/22",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "0.0.0.0/0",
+                "GatewayId": "igw-07d3f3cfb4eaf064c",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6da54004",
+                "GatewayId": "vpce-073b08f3bf298bba0",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6fa54006",
+                "GatewayId": "vpce-0f8eb2316e5a5d279",
+                "Origin": "CreateRoute",
+                "State": "active"
+            }
+        ],
+        "Associations": [
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-0e9d2d3b82f0a6d62",
+                "RouteTableId": "rtb-0b2fed1323d40c1c8",
+                "SubnetId": "subnet-03bfb50413cd84735",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            },
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-0703830cd13daddc7",
+                "RouteTableId": "rtb-0b2fed1323d40c1c8",
+                "SubnetId": "subnet-0e065123fff7bd1ce",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            },
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-02a14f9ecfc896b3b",
+                "RouteTableId": "rtb-0b2fed1323d40c1c8",
+                "SubnetId": "subnet-0b8a0a0e24462806e",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            }
+        ]
+    },
+    {
+        "ID": "rtb-016dd35ce525ec0ca",
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.228.192.0/22",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            }
+        ],
+        "Associations": [
+            {
+                "Main": true,
+                "RouteTableAssociationId": "rtbassoc-0e6516253e7f0478c",
+                "RouteTableId": "rtb-016dd35ce525ec0ca",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            }
+        ]
+    },
+    {
+        "ID": "rtb-0e7aad2fc406bcb87",
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.229.192.0/22",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "0.0.0.0/0",
+                "TransitGatewayId": "tgw-04ece9a5cefc9ec88",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6da54004",
+                "GatewayId": "vpce-073b08f3bf298bba0",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6fa54006",
+                "GatewayId": "vpce-0f8eb2316e5a5d279",
+                "Origin": "CreateRoute",
+                "State": "active"
+            }
+        ],
+        "Associations": [
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-0b80a13d290e1fcc2",
+                "RouteTableId": "rtb-0e7aad2fc406bcb87",
+                "SubnetId": "subnet-0ee44b0150a5fe713",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            }
+        ]
+    },
+    {
+        "ID": "rtb-04d1d8153b5efc385",
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.228.192.0/22",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "0.0.0.0/0",
+                "TransitGatewayId": "tgw-04ece9a5cefc9ec88",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6da54004",
+                "GatewayId": "vpce-0a583af3d4e1e2f31",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6fa54006",
+                "GatewayId": "vpce-0e59ab6b5d68f871b",
+                "Origin": "CreateRoute",
+                "State": "active"
+            }
+        ],
+        "Associations": [
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-0b484fe4a4809bcf1",
+                "RouteTableId": "rtb-04d1d8153b5efc385",
+                "SubnetId": "subnet-04cd3489883d098e2",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            }
+        ]
+    },
+    {
+        "ID": "rtb-043ca0dfafcb32924",
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.224.40.0/22",
+                "TransitGatewayId": "tgw-04ece9a5cefc9ec88",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "10.228.192.0/22",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "0.0.0.0/0",
+                "GatewayId": "igw-043267dfaa6b6ce08",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6da54004",
+                "GatewayId": "vpce-0a583af3d4e1e2f31",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6fa54006",
+                "GatewayId": "vpce-0e59ab6b5d68f871b",
+                "Origin": "CreateRoute",
+                "State": "active"
+            }
+        ],
+        "Associations": [
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-0f61904d8346b7984",
+                "RouteTableId": "rtb-043ca0dfafcb32924",
+                "SubnetId": "subnet-0c7eaccf191778dbf",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            },
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-000124d77704f2b5b",
+                "RouteTableId": "rtb-043ca0dfafcb32924",
+                "SubnetId": "subnet-09f6fc787004e8c0c",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            },
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-0216db23e5ca96a4c",
+                "RouteTableId": "rtb-043ca0dfafcb32924",
+                "SubnetId": "subnet-0a399dd35c174f1d2",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            }
+        ]
+    },
+    {
+        "ID": "rtb-0cf93f4239095d18d",
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.229.192.0/22",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "0.0.0.0/0",
+                "TransitGatewayId": "tgw-04ece9a5cefc9ec88",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6da54004",
+                "GatewayId": "vpce-073b08f3bf298bba0",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6fa54006",
+                "GatewayId": "vpce-0f8eb2316e5a5d279",
+                "Origin": "CreateRoute",
+                "State": "active"
+            }
+        ],
+        "Associations": [
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-07b9a130df67de4b3",
+                "RouteTableId": "rtb-0cf93f4239095d18d",
+                "SubnetId": "subnet-027bd62bb1dc4c7e1",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            }
+        ]
+    },
+    {
+        "ID": "rtb-0a29476a452e00025",
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.229.192.0/22",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            }
+        ],
+        "Associations": [
+            {
+                "Main": true,
+                "RouteTableAssociationId": "rtbassoc-0507bb574e4399801",
+                "RouteTableId": "rtb-0a29476a452e00025",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            }
+        ]
+    },
+    {
+        "ID": "rtb-0aa177706aea3bc1a",
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.229.192.0/22",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "0.0.0.0/0",
+                "TransitGatewayId": "tgw-04ece9a5cefc9ec88",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6da54004",
+                "GatewayId": "vpce-073b08f3bf298bba0",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6fa54006",
+                "GatewayId": "vpce-0f8eb2316e5a5d279",
+                "Origin": "CreateRoute",
+                "State": "active"
+            }
+        ],
+        "Associations": [
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-0b91e6405dd7ee3e4",
+                "RouteTableId": "rtb-0aa177706aea3bc1a",
+                "SubnetId": "subnet-0ba3132148d266532",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            }
+        ]
+    },
+    {
+        "ID": "rtb-0956b0dcf426cd316",
+        "Routes": [
+            {
+                "DestinationCidrBlock": "10.228.192.0/22",
+                "GatewayId": "local",
+                "Origin": "CreateRouteTable",
+                "State": "active"
+            },
+            {
+                "DestinationCidrBlock": "0.0.0.0/0",
+                "TransitGatewayId": "tgw-04ece9a5cefc9ec88",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6da54004",
+                "GatewayId": "vpce-0a583af3d4e1e2f31",
+                "Origin": "CreateRoute",
+                "State": "active"
+            },
+            {
+                "DestinationPrefixListId": "pl-6fa54006",
+                "GatewayId": "vpce-0e59ab6b5d68f871b",
+                "Origin": "CreateRoute",
+                "State": "active"
+            }
+        ],
+        "Associations": [
+            {
+                "Main": false,
+                "RouteTableAssociationId": "rtbassoc-06e76d11dcdc39656",
+                "RouteTableId": "rtb-0956b0dcf426cd316",
+                "SubnetId": "subnet-006113c948fbda3aa",
+                "AssociationState": {
+                    "State": "associated"
+                }
+            }
+        ]
+    }
+]

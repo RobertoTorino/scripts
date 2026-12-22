@@ -1,0 +1,2 @@
+run codepipeline
+aws codepipeline start-pipeline-execution --name  product-catalog-service-uitestonly-pipeline

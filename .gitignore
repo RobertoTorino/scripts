@@ -1,0 +1,10 @@
+/.idea/
+*.log
+
+# Python virtual environments
+python/bin/
+python/lib/
+python/include/
+python/pyvenv.cfg
+.venv/
+__pycache__/

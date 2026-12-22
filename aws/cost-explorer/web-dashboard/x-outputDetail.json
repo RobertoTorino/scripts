@@ -1,0 +1,90 @@
+{
+  "AWS CloudTrail": {
+    "Amount": "206.567312",
+    "Unit": "USD"
+  },
+  "AWS Config": {
+    "Amount": "6.3522785093",
+    "Unit": "USD"
+  },
+  "AWS Direct Connect": {
+    "Amount": "0.0060581341",
+    "Unit": "USD"
+  },
+  "AWS Key Management Service": {
+    "Amount": "28.9308106269",
+    "Unit": "USD"
+  },
+  "AWS Lambda": {
+    "Amount": "0.798364406",
+    "Unit": "USD"
+  },
+  "AWS Secrets Manager": {
+    "Amount": "2.3002794232",
+    "Unit": "USD"
+  },
+  "AWS Security Hub": {
+    "Amount": "3.6871637723",
+    "Unit": "USD"
+  },
+  "AWS Step Functions": {
+    "Amount": "0.0115986544",
+    "Unit": "USD"
+  },
+  "AWS WAF": {
+    "Amount": "4.893249372",
+    "Unit": "USD"
+  },
+  "Amazon API Gateway": {
+    "Amount": "0.3703426626",
+    "Unit": "USD"
+  },
+  "Amazon DynamoDB": {
+    "Amount": "0.3437667099",
+    "Unit": "USD"
+  },
+  "Amazon EC2 Container Registry (ECR)": {
+    "Amount": "0.9544615488",
+    "Unit": "USD"
+  },
+  "Amazon Elastic Container Service": {
+    "Amount": "1.2814869128",
+    "Unit": "USD"
+  },
+  "Amazon Elastic Load Balancing": {
+    "Amount": "122.9529558513",
+    "Unit": "USD"
+  },
+  "Amazon GuardDuty": {
+    "Amount": "536.590689868",
+    "Unit": "USD"
+  },
+  "Amazon Route 53": {
+    "Amount": "0.5586128074",
+    "Unit": "USD"
+  },
+  "Amazon Simple Notification Service": {
+    "Amount": "34.5294094014",
+    "Unit": "USD"
+  },
+  "Amazon Simple Queue Service": {
+    "Amount": "2.2230532",
+    "Unit": "USD"
+  },
+  "Amazon Simple Storage Service": {
+    "Amount": "1.2903190908",
+    "Unit": "USD"
+  },
+  "Amazon Virtual Private Cloud": {
+    "Amount": "178.7260903105",
+    "Unit": "USD"
+  },
+  "AmazonCloudWatch": {
+    "Amount": "88.6051587913",
+    "Unit": "USD"
+  },
+  "Tax": {
+    "Amount": "209.39",
+    "Unit": "USD"
+  }
+}

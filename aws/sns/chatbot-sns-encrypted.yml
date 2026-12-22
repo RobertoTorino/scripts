@@ -1,0 +1,18 @@
+
+If you have SSE on your SNS enabled for your Amazon SNS topics,
+you must include the following section in your AWS KMS key policy.
+This gives sending services such as Amazon EventBridge permissions
+to post events to the encrypted Amazon SNS topics.
+
+{
+"Sid": "Allow CWE to use the key",
+"Effect": "Allow",
+"Principal": {
+"Service": "events.amazonaws.com"
+},
+"Action": [
+"kms:Decrypt",
+"kms:GenerateDataKey"
+],
+"Resource": "*"
+}

@@ -1,0 +1,162 @@
+{
+  "AWS CloudShell": {
+    "Amount": "0.0000000565",
+    "Unit": "USD"
+  },
+  "AWS CloudTrail": {
+    "Amount": "157.7613625",
+    "Unit": "USD"
+  },
+  "AWS CodeArtifact": {
+    "Amount": "0.0000000066",
+    "Unit": "USD"
+  },
+  "AWS CodePipeline": {
+    "Amount": "15.9710144928",
+    "Unit": "USD"
+  },
+  "AWS Config": {
+    "Amount": "52.6694373548",
+    "Unit": "USD"
+  },
+  "AWS Glue": {
+    "Amount": "0.9459772413",
+    "Unit": "USD"
+  },
+  "AWS Key Management Service": {
+    "Amount": "13.1823624524",
+    "Unit": "USD"
+  },
+  "AWS Lambda": {
+    "Amount": "5.4610100467",
+    "Unit": "USD"
+  },
+  "AWS Secrets Manager": {
+    "Amount": "23.4320638904",
+    "Unit": "USD"
+  },
+  "AWS Security Hub": {
+    "Amount": "23.5138859244",
+    "Unit": "USD"
+  },
+  "AWS Step Functions": {
+    "Amount": "0.0221692754",
+    "Unit": "USD"
+  },
+  "AWS Systems Manager": {
+    "Amount": "0.103585",
+    "Unit": "USD"
+  },
+  "AWS Transfer Family": {
+    "Amount": "387.5330452545",
+    "Unit": "USD"
+  },
+  "AWS WAF": {
+    "Amount": "15.5883118431",
+    "Unit": "USD"
+  },
+  "AWS X-Ray": {
+    "Amount": "2.3926500993",
+    "Unit": "USD"
+  },
+  "Amazon API Gateway": {
+    "Amount": "50.4191195756",
+    "Unit": "USD"
+  },
+  "Amazon Athena": {
+    "Amount": "43.094025",
+    "Unit": "USD"
+  },
+  "Amazon CloudFront": {
+    "Amount": "0.0130589609",
+    "Unit": "USD"
+  },
+  "Amazon Cognito": {
+    "Amount": "0.1840909095",
+    "Unit": "USD"
+  },
+  "Amazon DynamoDB": {
+    "Amount": "0.0012194112",
+    "Unit": "USD"
+  },
+  "Amazon EC2 Container Registry (ECR)": {
+    "Amount": "56.7241683179",
+    "Unit": "USD"
+  },
+  "EC2 - Other": {
+    "Amount": "25.0134994752",
+    "Unit": "USD"
+  },
+  "Amazon Elastic Compute Cloud - Compute": {
+    "Amount": "-1.1448491205",
+    "Unit": "USD"
+  },
+  "Amazon Elastic Container Service": {
+    "Amount": "20.0048533601",
+    "Unit": "USD"
+  },
+  "Amazon Elastic Load Balancing": {
+    "Amount": "201.5323591172",
+    "Unit": "USD"
+  },
+  "Amazon GuardDuty": {
+    "Amount": "186.8419682232",
+    "Unit": "USD"
+  },
+  "Amazon Kinesis Firehose": {
+    "Amount": "0.2429206912",
+    "Unit": "USD"
+  },
+  "Amazon OpenSearch Service": {
+    "Amount": "194.4899036537",
+    "Unit": "USD"
+  },
+  "Amazon Relational Database Service": {
+    "Amount": "1733.3479033541",
+    "Unit": "USD"
+  },
+  "Amazon Route 53": {
+    "Amount": "3.2845432057",
+    "Unit": "USD"
+  },
+  "Amazon Simple Email Service": {
+    "Amount": "0.002802903",
+    "Unit": "USD"
+  },
+  "Amazon Simple Notification Service": {
+    "Amount": "57.3759957164",
+    "Unit": "USD"
+  },
+  "Amazon Simple Queue Service": {
+    "Amount": "14.6556822978",
+    "Unit": "USD"
+  },
+  "Amazon Simple Storage Service": {
+    "Amount": "288.7297151561",
+    "Unit": "USD"
+  },
+  "Amazon SimpleDB": {
+    "Amount": "0",
+    "Unit": "USD"
+  },
+  "Amazon Virtual Private Cloud": {
+    "Amount": "225.2106256403",
+    "Unit": "USD"
+  },
+  "AmazonCloudWatch": {
+    "Amount": "228.908368963",
+    "Unit": "USD"
+  },
+  "CloudWatch Events": {
+    "Amount": "0.100376",
+    "Unit": "USD"
+  },
+  "CodeBuild": {
+    "Amount": "119.7561946737",
+    "Unit": "USD"
+  },
+  "Tax": {
+    "Amount": "679.33",
+    "Unit": "USD"
+  }
+}

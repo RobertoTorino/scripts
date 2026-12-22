@@ -1,0 +1,53 @@
+[profile default]
+sso_start_url = https://d-93677093a7.awsapps.com/start
+sso_region = eu-west-1
+sso_account_id = 769369456184
+sso_role_name = dpg-administrator-cf
+region = eu-west-1
+output = json
+duration_seconds = 43200
+
+[profile DISTRIBUTIE-769369456184]
+sso_start_url = https://d-93677093a7.awsapps.com/start
+sso_region = eu-west-1
+sso_account_id = 769369456184
+sso_role_name = dpg-administrator-cf
+region = eu-west-1
+output = json
+duration_seconds = 43200
+
+[profile PARADISE-NONPROD-715510619576]
+sso_start_url = https://d-93677093a7.awsapps.com/start
+sso_region = eu-west-1
+sso_account_id = 715510619576
+sso_role_name = dpg-administrator-cf
+region = eu-west-1
+output = json
+duration_seconds = 43200
+
+[profile PARADISE-PROD-691915824634]
+sso_start_url = https://d-93677093a7.awsapps.com/start
+sso_region = eu-west-1
+sso_account_id = 691915824634
+sso_role_name = dpg-administrator-cf
+region = eu-west-1
+output = json
+duration_seconds = 43200
+
+[profile MONITORING-PROD-912801296442]
+sso_start_url = https://d-93677093a7.awsapps.com/start
+sso_region = eu-west-1
+sso_account_id = 912801296442
+sso_role_name = dpg-administrator-cf
+region = eu-west-1
+output = json
+duration_seconds = 43200
+
+[profile MONITORING-NONPROD-962625847340]
+sso_start_url = https://d-93677093a7.awsapps.com/start
+sso_region = eu-west-1
+sso_account_id = 962625847340
+sso_role_name = dpg-readonly-cf
+region = eu-west-1
+output = json
+duration_seconds = 43200

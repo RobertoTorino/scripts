@@ -1,0 +1,49 @@
+#!/bin/sh
+
+# https://docs.commonfate.io/granted/getting-started
+alias assume="source assume"
+PROFILE="TELEPHONY-284669853159 CENTRAL-288936206047
+CSS-PROD-037525244008 CSS-NONPROD-009919116310 CSS-BUILD-144590576402 DISTRIBUTIE-769369456184 PARADISE-PROD-691915824634
+PARADISE-NONPROD-715510619576 IDE-PROD-179998496726 IDE-NONPROD-251435566196 IDE-BUILD-277447108860 LVK-PROD-314842100699
+LVK-NONPROD-801408737207 LVK-BUILD-035288788583 MONITORING-PROD-912801296442 MONITORING-NONPROD-962625847340"
+
+# Display menu to the user
+select profile in $PROFILE; do
+case $profile in
+"TELEPHONY-284669853159|CENTRAL-288936206047| \
+CSS-PROD-037525244008|CSS-NONPROD-009919116310|CSS-BUILD-144590576402|DISTRIBUTIE-769369456184|PARADISE-PROD-691915824634| \
+PARADISE-NONPROD-715510619576|IDE-PROD-179998496726|IDE-NONPROD-251435566196|IDE-BUILD-277447108860|LVK-PROD-314842100699| \
+LVK-NONPROD-801408737207|LVK-BUILD-035288788583|MONITORING-PROD-912801296442|MONITORING-NONPROD-962625847340)
+
+DATE=$( date "+%d-%m-%Y %H:%M:%S" )
+echo "Date/time: $DATE"
+echo
+
+cd ../logic || exit
+
+if [[ "$(ls -1d output-forecast 2>/dev/null | wc -l)" -lt 1 ]];
+then
+exit 1;
+fi
+pwd
+if ! mv -vf $backup backup-forecast; then {
+  echo " Operation error! Files and/or directories not found!" ;
+  exit 1;
+  }
+fi
+
+printf '%.s─' $(seq 1 $(tput cols))
+echo "Table data backup was successful! ✨ ✨ "
+printf '%.s─' $(seq 1 $(tput cols))
+
+echo
+break
+;;
+*)
+echo "Error! Please check your logs."
+;;
+esac
+done
+
+sleep 2
+kill -15 $PPID

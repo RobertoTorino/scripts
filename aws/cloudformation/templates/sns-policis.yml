@@ -1,0 +1,128 @@
+{
+  "Id": "Policy_ID",
+  "Statement": [
+    {
+      "Sid": "AWSConfigSNSPolicy",
+      "Action": [
+        "sns:Publish"
+      ],
+      "Effect": "Allow",
+      "Resource": "arn:aws:sns:eu-west-1:978605098368:account-service-non-prod",
+      "Principal": {
+        "AWS": [
+          "791385305479"
+        ]
+      }
+    }
+  ]
+}
+
+{
+    "Sid": "AWSConfigSNSPolicy",
+    "Effect": "Allow",
+    "Principal": {
+      "AWS": "arn:aws:iam::791385305479:root"
+    },
+    "Action": "sns:Publish",
+    "Resource": "arn:aws:sns:eu-west-1:978605098368:account-service-non-prod"
+  }
+]
+}
+
+{
+    "ParameterKey": "AccountEventSnsTopic",
+    "ParameterValue": "arn:aws:sns:eu-west-1:978605098368:account-service-non-prod"
+  },
+
+
+  {
+    "Sid": "AWSConfigSNSPolicy",
+    "Effect": "Allow",
+    "Principal": {
+      "AWS": "arn:aws:iam::791385305479:root"
+    },
+    "Action": "sns:Publish",
+    "Resource": "arn:aws:sns:eu-west-1:978605098368:product-catalog-service-product-non-prod"
+  }
+]
+
+
+  {
+    "ParameterKey": "ProductCatalogueEventSnsTopic",
+    "ParameterValue": "arn:aws:sns:eu-west-1:978605098368:product-catalog-service-product-non-prod"
+  },
+
+
+  {
+    "Sid": "AWSConfigSNSPolicy",
+    "Effect": "Allow",
+    "Principal": {
+      "AWS": "arn:aws:iam::791385305479:root"
+    },
+    "Action": "sns:Publish",
+    "Resource": "arn:aws:sns:eu-west-1:978605098368:subscription-service-subscription-non-prod"
+  }
+]
+
+
+
+  
+  {
+    "ParameterKey": "SubscriptionEventSnsTopic",
+    "ParameterValue": "arn:aws:sns:eu-west-1:978605098368:subscription-service-subscription-non-prod"
+  }
+
+
+
+
+  {
+    "ParameterKey": "AccountSnsTopic",
+    "ParameterValue": "arn:aws:sns:eu-west-1:271541896657:nonprod-account-service-topic"
+  },
+  {
+    "ParameterKey": "ProductSnsTopic",
+    "ParameterValue": "arn:aws:sns:eu-west-1:409382319124:nonprod-product-catalog-service-product-topic"
+  },
+  {
+    "ParameterKey": "SubscriptionSnsTopic",
+    "ParameterValue": "arn:aws:sns:eu-west-1:146450890155:nonprod-subscription-service-topic"
+  },
+
+
+  
+  
+  {
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "VisualEditor0",
+            "Effect": "Allow",
+            "Action": [
+                "sns:Publish",
+                "sns:DeleteTopic",
+                "sns:CreateTopic",
+                "sns:ConfirmSubscription",
+                "sns:SetTopicAttributes",
+                "sns:Subscribe"
+            ],
+            "Resource": "arn:aws:sns:us-east-1:978605098368:cloudwatch-alarm-to-hipchat-notifications"
+        },
+        {
+            "Sid": "VisualEditor1",
+            "Effect": "Allow",
+            "Action": [
+                "sns:DeleteEndpoint",
+                "sns:SetEndpointAttributes",
+                "sns:SetSubscriptionAttributes",
+                "sns:DeletePlatformApplication",
+                "sns:CreatePlatformApplication",
+                "sns:SetPlatformApplicationAttributes",
+                "sns:SetSMSAttributes",
+                "sns:CreatePlatformEndpoint",
+                "sns:Unsubscribe",
+                "sns:OptInPhoneNumber"
+            ],
+            "Resource": "*"
+        }
+    ]
+}

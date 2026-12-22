@@ -1,0 +1,34 @@
+{
+  "size": 2,
+  "sort": "@timestamp",
+  "_source": [
+    "@timestamp",
+    "details"
+  ],
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "range": {
+            "@timestamp": {
+              "gte": "now-30m",
+              "lte": "now+30m",
+              "time_zone": "Europe/Paris"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
+
+
+{
+  "query": {
+    "multi_match": {
+      "query": "elastic search",
+          "environment": "PROD",
+      "fields": ["title", "summary", "content", "category"]
+    }
+  }
+}

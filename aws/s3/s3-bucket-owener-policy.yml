@@ -1,0 +1,38 @@
+{
+    "Version": "2012-10-17",
+    "Id": "Policy",
+    "Statement": [
+        {
+            "Sid": "statement",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::destiny-account:root"
+            },
+            "Action": "s3:*",
+            "Resource": [
+                "arn:aws:s3:::your-bucket-source-account/*",
+                "arn:aws:s3:::your-bucket-source-account"
+            ]
+        }
+    ]
+}
+
+
+  {
+    "Version": "2012-10-17",
+    "Id": "Policy",
+    "Statement": [
+        {
+            "Sid": "statement",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::314842100699:root"
+            },
+            "Action": "s3:*",
+            "Resource": [
+                "arn:aws:s3:::dpp-lvk-poc-non-prod/*",
+                "arn:aws:s3:::dpp-lvk-poc-non-prod"
+            ]
+        }
+    ]
+}

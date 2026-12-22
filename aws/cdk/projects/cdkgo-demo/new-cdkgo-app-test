@@ -1,0 +1,26 @@
+package main
+
+import (
+	"github.com/aws/aws-cdk-go/awscdk/v2"
+	"github.com/aws/aws-cdk-go/awscdk/v2/assertions"
+	"github.com/aws/jsii-runtime-go"
+)
+
+import (
+	"testing"
+)
+
+// example test.
+// example resource in new-cdkgo-app_test.go
+func TestNewCdkgoAppStack(t *testing.T) {
+	// GIVEN
+	app := awscdk.NewApp(nil)
+
+	// WHEN
+	stack := NewNewCdkgoAppStack(app, "MyStack", nil)
+
+	// THEN
+	template := assertions.Template_FromStack(stack, nil)
+
+	template.HasResourceProperties(jsii.String("AWS::S3::Bucket"), map[string]interface{}{})
+}
